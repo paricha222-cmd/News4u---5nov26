@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "2026-11-29-0700-diaria",
+  "title": "Edição diária",
+  "cutoff": "2026-11-29T07:00:00-03:00",
+  "timezone": "America/Sao_Paulo",
+  "sections": [
+    {
+      "name": "Economia",
+      "stories": [
+        {
+          "headline": "Black Friday movimenta R$ 5,45 bilhões no comércio eletrônico",
+          "summary": "As vendas on-line na sexta (27) cresceram 3% em relação à data equivalente de 2025, segundo a Confi/Neotrust. O levantamento cobre o dia da Black Friday, não toda a campanha.",
+          "source": "Estadão Conteúdo/UOL, 28/11, 17h57",
+          "url": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/11/28/vendas-online-na-black-friday-crescem-3-e-movimentam-r-545-bilhoes-aponta-neotrust.amp.htm"
+        },
+        {
+          "headline": "PIB brasileiro e emprego nos EUA marcam a agenda da semana",
+          "summary": "O IBGE divulga o PIB do terceiro trimestre na quarta (2) e a produção industrial na quinta (3). O relatório de emprego dos Estados Unidos está previsto para sexta (4).",
+          "source": "UOL Economia, 29/11, 5h30",
+          "url": "https://economia.uol.com.br/noticias/redacao/2026/11/29/agenda-da-semanal-29-de-novembro--5-de-dezembro-de-2026.ghtm"
+        },
+        {
+          "headline": "Estudo mapeia US$ 18 bilhões em projetos de integração energética na América do Sul",
+          "summary": "O levantamento, apoiado pela CAF e pela OLACDE, identificou 17 projetos de gás e eletricidade em seis países, incluindo o Brasil. Estima até US$ 4,5 bilhões em benefícios líquidos até 2035. Não se trata de obras aprovadas.",
+          "source": "Reuters/Agência Brasil, 28/11, 11h30",
+          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/estudo-preve-integracao-de-gas-e-eletricidade-na-america-do-sul"
+        },
+        {
+          "headline": "Fachin autoriza devolução de R$ 316,4 milhões ao BRB",
+          "summary": "A decisão permite repasses de recursos retidos na liquidação do Banco Master quando a titularidade for clara e não houver indício de irregularidade. Outros R$ 218 milhões seguem bloqueados. A autorização não confirma o pagamento.",
+          "source": "Radioagência Nacional, 28/11, 16h21",
+          "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/justica/audio/2026-11/fachin-autoriza-devolucao-de-r-3164-milhoes-ao-brb"
+        }
+      ]
+    },
+    {
+      "name": "Previdência",
+      "stories": [
+        {
+          "headline": "Fundos de servidores federais e distritais discutem como orientar participantes",
+          "summary": "O seminário de DF-PREVICOM, Funpresp-Exe e Funpresp-Jud reuniu 241 pessoas presencialmente no TSE. O painel abordou contribuições, extratos e simuladores. A DF-PREVICOM também relatou ações de orientação em posses e na integração de servidores.",
+          "source": "DF-PREVICOM, 27/11",
+          "url": "https://www.dfprevicom.com.br/informe-se/noticias/df-previcom-funpresp-exe-e-funpresp-jud-realizam-o-3o-seminario-de-previdencia-complementar-do-servidor-publico-em-brasilia"
+        },
+        {
+          "headline": "Manausprev registra 18.904 inscritos no concurso",
+          "summary": "As provas para analista e técnico previdenciário estão previstas para 6 de dezembro. Os candidatos podem consultar horário e local no Cartão Informativo da Fundação Carlos Chagas.",
+          "source": "Prefeitura de Manaus, 27/11, 16h04",
+          "url": "https://www.manaus.am.gov.br/semcom/prefeitura-concurso-manausprev/"
+        },
+        {
+          "headline": "CamboriúPrev inaugura sede própria no centro da cidade",
+          "summary": "O imóvel, adquirido no fim de 2025 por R$ 3,1 milhões, passa a abrigar o atendimento a servidores, aposentados e pensionistas. O instituto informa que também atende em domicílio quem tem dificuldade de locomoção.",
+          "source": "Prefeitura de Camboriú, 27/11",
+          "url": "https://camboriu.sc.gov.br/camboriu-inaugura-sede-propria-do-instituto-de-previdencia-camboriuprev/"
+        },
+        {
+          "headline": "INSS anuncia atendimento sem agendamento em dois municípios do Amapá",
+          "summary": "A ação com o Tribunal Regional do Trabalho atende em Pedra Branca do Amapari em 1º e 2 de dezembro e em Serra do Navio nos dias 3 e 4. É preciso levar identificação e os documentos do serviço procurado.",
+          "source": "INSS, 27/11, 13h57",
+          "url": "https://www.gov.br/inss/pt-br/noticias/inss-e-trt-promovem-acao-em-pedra-branca-do-amapari-e-serra-do-navio-no-amapa"
+        }
+      ]
+    },
+    {
+      "name": "Esportes",
+      "stories": [
+        {
+          "headline": "Palmeiras conquista o tetra da Libertadores",
+          "summary": "Ramón Sosa marcou no 1 a 0 sobre o Estudiantes no Estádio Centenário, em Montevidéu. O Palmeiras chegou a quatro títulos da competição.",
+          "source": "Palmeiras, 28/11, 19h46",
+          "url": "https://www.palmeiras.com.br/noticias/com-gol-de-sosa-palmeiras-vence-estudiantes-em-montevideu-e-conquista-tetra-da-libertadores/"
+        },
+        {
+          "headline": "Russell faz a pole para o GP do Catar",
+          "summary": "Kimi Antonelli larga em segundo e Lando Norris em terceiro. Gabriel Bortoleto sai em 13º e Rafael Câmara, em 18º após perder três posições por atrapalhar Bortoleto na classificação. A corrida começa às 13h de Brasília.",
+          "source": "ge, 28/11",
+          "url": "https://ge.globo.com/motor/formula-1/noticia/2026/11/28/gp-do-catar-russell-leva-a-pole-bortoleto-e-13o-e-camara-fica-em-15o.ghtml"
+        },
+        {
+          "headline": "Espanha elimina a Grã-Bretanha e faz a final da Copa Davis com a Itália",
+          "summary": "Rafael Jódar venceu Cameron Norrie, e Carlos Alcaraz superou Arthur Fery por 6/2 e 6/1. A final começa às 11h de Brasília neste domingo, em Bolonha.",
+          "source": "Tênis Brasil, 28/11, 11h29",
+          "url": "https://tenisbrasil.uol.com.br/alcaraz-passa-facil-por-fery-e-garante-a-espanha-em-mais-uma-final.html"
+        },
+        {
+          "headline": "Fortaleza vence Criciúma e garante acesso à Série A",
+          "summary": "O Fortaleza venceu por 2 a 0 no Castelão e reverteu a derrota por 1 a 0 na ida do playoff. O clube ficou com a última vaga na Série A de 2027.",
+          "source": "Gazeta Esportiva, 28/11, 21h58",
+          "url": "https://www.gazetaesportiva.com/times/fortaleza/fortaleza-vence-criciuma-e-garante-acesso-serie-a-2027/"
+        }
+      ]
+    }
+  ]
+}
