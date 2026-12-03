@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-03-0700-diaria",
+  "title": "Edição diária",
+  "cutoff": "2026-12-03T07:00:00-03:00",
+  "timezone": "America/Sao_Paulo",
+  "sections": [
+    {
+      "name": "Economia",
+      "stories": [
+        {
+          "headline": "PIB do Brasil recua 0,4% no terceiro trimestre",
+          "summary": "Foi a primeira queda ante o trimestre anterior desde 2021. Os serviços recuaram 0,4%, enquanto indústria e agropecuária cresceram. Em quatro trimestres, o PIB ainda acumula alta de 2%.",
+          "source": "Agência Brasil, 2/12, 9h04",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/economia-brasileira-recua-04-no-terceiro-trimestre-mostra-ibge"
+        },
+        {
+          "headline": "Primeiro leilão de baterias contrata 2,17 GW de potência",
+          "summary": "A Aneel informou que 69 projetos foram selecionados, com deságio médio de 53,58%. As baterias poderão devolver energia à rede nos picos de demanda. O início do fornecimento está previsto para agosto de 2028.",
+          "source": "Aneel, 2/12, 20h57",
+          "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/leilao-de-sistemas-de-armazenamento-negocia-mais-de-2-17-mil-mw-em-baterias-para-reforcar-o-abastecimento-de-energia-no-brasil"
+        },
+        {
+          "headline": "Ibovespa perde 1,15% no segundo pregão de dezembro",
+          "summary": "O índice encerrou a quarta-feira aos 172.625,31 pontos, no dia da divulgação do PIB. Foi a segunda queda seguida.",
+          "source": "Bora Investir/B3, 2/12, 19h04",
+          "url": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-recua-115-com-queda-do-pib-no-terceiro-trimestre-dolar-fica-em-r-558/"
+        },
+        {
+          "headline": "Trabuco discute agenda fiscal com o Ministério do Planejamento",
+          "summary": "Segundo a CNN, o futuro ministro da Fazenda se reuniu com Bruno Moretti em Brasília e ouviu detalhes do plano fiscal em discussão. O encontro não equivale a anúncio de medidas.",
+          "source": "CNN Brasil, 2/12",
+          "url": "https://www.cnnbrasil.com.br/blogs/debora-bergamasco/politica/trabuco-se-reune-com-o-ministro-do-planejamento/"
+        }
+      ]
+    },
+    {
+      "name": "Previdência",
+      "stories": [
+        {
+          "headline": "TCU recomenda medir o efeito das falhas da Dataprev no atendimento",
+          "summary": "Em resumo publicado na quarta, o tribunal mostrou que indicadores de infraestrutura não refletiam bem as interrupções nos serviços previdenciários. O acórdão de setembro recomenda medir o impacto nas atividades do INSS e formalizar a coordenação dos incidentes.",
+          "source": "TCU, resumo de 2/12",
+          "url": "https://portal.tcu.gov.br/publicacoes-institucionais/temas-fiscalizados/sistemas-previdenciarios"
+        },
+        {
+          "headline": "RPPS têm até 10/12 para comprovar condições do parcelamento especial",
+          "summary": "O prazo vale para os acordos da EC 136 formalizados no Cadprev até 31/8. O Ministério orienta conferir a lei autorizativa, as mudanças nas regras do RPPS e a situação da previdência complementar no DIPR mais recente.",
+          "source": "Ministério da Previdência Social, 1º/12",
+          "url": "https://www.gov.br/previdencia/pt-br/assuntos/rpps/acontece-na-srpps/informativo-mensal-dos-rpps-edicao-lxxv-nov-2026"
+        },
+        {
+          "headline": "Previc tem nova diretora de Administração",
+          "summary": "Hafra Viveiros Macêdo foi nomeada pela Portaria MPS 1.173, publicada no Diário Oficial em 1º de dezembro. Ela é servidora de carreira do INSS e atuava no gabinete do Ministério da Previdência.",
+          "source": "Abrapp, 1º/12",
+          "url": "https://blog.abrapp.org.br/blog/previc-tem-nova-diretora-de-administracao/"
+        },
+        {
+          "headline": "Abrapp lança hub para comunicadores de fundos de pensão no dia 8",
+          "summary": "O encontro de lançamento será às 15h de Brasília, no YouTube da Abrapp. A rede foi criada para que profissionais das entidades associadas troquem referências e desenvolvam ações conjuntas.",
+          "source": "Abrapp, 30/11",
+          "url": "https://blog.abrapp.org.br/blog/hub-de-comunicacao-da-abrapp-sera-lancado-dia-8-de-dezembro/"
+        }
+      ]
+    },
+    {
+      "name": "Esportes",
+      "stories": [
+        {
+          "headline": "Internacional e Botafogo caem na rodada final do Brasileirão",
+          "summary": "O Inter perdeu por 3 a 2 para o Cruzeiro e o Botafogo, por 2 a 0 para o Santos. Os dois se juntam a Remo e Chapecoense na Série B de 2027. O Santos garantiu vaga na fase preliminar da Libertadores.",
+          "source": "Agência Brasil, 3/12, 0h24",
+          "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/inter-e-rebaixado-e-botafogo-cai-pela-4-vez"
+        },
+        {
+          "headline": "Russell, Hamilton e Norris disputam o terceiro lugar da F1",
+          "summary": "Na decisão em Abu Dhabi, George Russell chega com 282 pontos, sete a mais que Lewis Hamilton e oito a mais que Lando Norris. Kimi Antonelli já assegurou o título, e Max Verstappen, o vice.",
+          "source": "Fórmula 1, 2/12",
+          "url": "https://www.formula1.com/en/latest/article/whats-still-at-stake-at-the-2026-season-finale-in-abu-dhabi.6p0LSVWZQsxryT7XQfiSyP.6p0LSVWZQsxryT7XQfiSyP"
+        },
+        {
+          "headline": "Grêmio e Palmeiras decidem a Copa do Brasil no domingo",
+          "summary": "A final será em jogo único, às 16h de Brasília, no Mané Garrincha. O Grêmio chega à decisão após garantir a permanência na Série A na última rodada.",
+          "source": "CBF, tabela da final, e Agência Brasil, 3/12",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil/copa-brasil-masculino/gremio-e-palmeiras-decidem-copa-do-brasil-2026-no-dia-6-de-dezembro-as-16-h"
+        },
+        {
+          "headline": "Pedro Sakamoto cai na estreia do Challenger de Bogotá",
+          "summary": "O brasileiro perdeu por 6/4 e 6/1 para o colombiano Sergio Luis Hernández Ramírez, que veio da fase classificatória. O torneio é disputado no saibro.",
+          "source": "Info Tênis Brasil, 2/12, 10h59",
+          "url": "https://infotenisbrasil.com.br/pedro-sakamoto-hernandez-ramirez-estreia-bogota-2026/"
+        }
+      ]
+    }
+  ]
+}
