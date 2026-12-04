@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-04-0700-diaria",
+  "title": "Edição diária",
+  "cutoff": "2026-12-04T07:00:00-03:00",
+  "timezone": "America/Sao_Paulo",
+  "sections": [
+    {
+      "name": "Economia",
+      "stories": [
+        {
+          "headline": "Dólar sobe a R$ 5,68 e Ibovespa cai pelo terceiro pregão seguido",
+          "summary": "O índice fechou a quinta-feira em 170.703,08 pontos, baixa de 1,11%. Dados fracos da indústria e a incerteza sobre as medidas fiscais estiveram no radar do mercado.",
+          "source": "Bora Investir/B3, 3/12, 18h53",
+          "url": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-cai-111-com-industria-e-fiscal-brasileiro-no-radar-dolar-vai-r-568/"
+        },
+        {
+          "headline": "Produção industrial recua 0,2% em outubro",
+          "summary": "Na comparação com setembro, a produção de bens de consumo duráveis caiu 2,6%, a maior baixa entre as grandes categorias. A indústria acumula recuo de 0,1% no ano, segundo o IBGE.",
+          "source": "Agência Brasil, 3/12, 10h48",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/producao-industrial-recua-02-em-outubro"
+        },
+        {
+          "headline": "Governo anuncia até R$ 3 bilhões em crédito para companhias aéreas",
+          "summary": "A medida provisória assinada na quinta-feira prevê financiamento reembolsável de capital de giro em 2027 para empresas de transporte aéreo regular. O valor é o teto da linha, não um desembolso já realizado.",
+          "source": "Ministério do Turismo, 3/12",
+          "url": "https://www.gov.br/turismo/pt-br/assuntos/noticias/sem-aviacao-forte-nao-ha-turismo-forte-destaca-gustavo-feliciano-no-anuncio-de-mp-de-apoio-ao-setor-aereo"
+        },
+        {
+          "headline": "Segundo leilão de baterias começa às 10h, sem exigência de conteúdo nacional",
+          "summary": "Diferentemente da etapa de quarta-feira, a disputa de hoje não restringe a origem dos equipamentos. Os contratos têm 15 anos, com início do fornecimento previsto para agosto de 2028.",
+          "source": "Aneel, agenda de 4/12",
+          "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-realiza-leiloes-de-reserva-de-capacidade-para-armazenamento-de-energia-nos-dias-2-e-4-de-dezembro"
+        }
+      ]
+    },
+    {
+      "name": "Previdência",
+      "stories": [
+        {
+          "headline": "Previc apresenta guia de comunicação para fundos de pensão às 10h",
+          "summary": "O lançamento no YouTube terá orientações sobre linguagem simples, acessibilidade, atendimento e ouvidoria. O material é um guia de boas práticas para as entidades fechadas, não uma nova obrigação.",
+          "source": "Previc, agenda de 4/12",
+          "url": "https://www.gov.br/previc/pt-br/noticias/conexoes-previc-encerra-temporada-com-lancamento-do-guia-de-melhores-praticas-em-comunicacao"
+        },
+        {
+          "headline": "INSS oferece 8.547 vagas em mutirão de fim de semana",
+          "summary": "As perícias médicas e avaliações sociais de 5 e 6/12 exigem agendamento pelo Meu INSS ou pela Central 135. A lista oficial indica as agências e os serviços disponíveis em cada local.",
+          "source": "INSS, 3/12, 18h14",
+          "url": "https://www.gov.br/inss/pt-br/assuntos/mutirao-de-atendimentos-do-inss-oferece-8-5-mil-vagas-neste-fim-de-semana-5-e-6-12"
+        },
+        {
+          "headline": "Acordo para devolver descontos indevidos do INSS vence o Prêmio Innovare",
+          "summary": "A iniciativa premiada criou uma via administrativa de ressarcimento, sem ação judicial individual. Segundo a AGU, mais de 5 milhões de aposentados e pensionistas aderiram, e R$ 3,67 bilhões foram devolvidos.",
+          "source": "AGU, 3/12, 17h18",
+          "url": "https://www.gov.br/agu/pt-br/comunicacao/noticias/acordo-mediado-pela-agu-para-devolucao-de-descontos-do-inss-vence-premio-innovare"
+        },
+        {
+          "headline": "Congresso de conselheiros de RPPS encerra programação em Fortaleza",
+          "summary": "O encontro da ABIPEM tem palestras nesta sexta-feira e é voltado ao papel dos conselhos na tomada de decisões e no acompanhamento da gestão dos regimes próprios.",
+          "source": "ABIPEM, programação de 4/12",
+          "url": "https://eventos.inf.br/abipem/2026/14cbc/"
+        }
+      ]
+    },
+    {
+      "name": "Esportes",
+      "stories": [
+        {
+          "headline": "Samuel Lino é eleito o melhor jogador do Brasileirão",
+          "summary": "O atacante do Flamengo também foi escolhido para a seleção da Série A. A CBF destacou sua participação na campanha do título e a evolução do jogador após a pausa para a Copa do Mundo.",
+          "source": "CBF, 3/12",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-a/a/samuel-lino-e-eleito-o-melhor-jogador-do-campeonato-brasileiro-2026"
+        },
+        {
+          "headline": "Yanne, do Bahia, é eleita a melhor do Brasileirão Feminino",
+          "summary": "A goleira recebeu o prêmio da CBF na quinta-feira. Ela liderou o campeonato em defesas, com 86, e teve 14 intervenções classificadas como difíceis na primeira fase.",
+          "source": "CBF, 3/12",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-feminino/a/goleira-yanne-do-bahia-e-eleita-a-melhor-jogadora-do-campeonato-brasileiro-feminio-a-1"
+        },
+        {
+          "headline": "Abu Dhabi abre os treinos da última etapa da F1 nesta sexta",
+          "summary": "A primeira sessão está no programa das 6h30 às 7h30 de Brasília, e a segunda começa às 10h. A classificação será no sábado, às 11h, e a corrida de domingo está marcada para as 10h.",
+          "source": "Fórmula 1, programação de 4 a 6/12",
+          "url": "https://www.formula1.com/en/latest/article/formula-1-etihad-airways-abu-dhabi-grand-prix-2026.5mmDojxBdiltjPgeIxAKOq"
+        },
+        {
+          "headline": "Laura Pigossi elimina a cabeça de chave número 1 em Quito",
+          "summary": "A brasileira venceu a alemã Tatjana Maria por 6/4 e 6/2 e avançou às quartas do WTA 125. O jogo havia sido interrompido pela chuva no primeiro set e foi concluído na quinta-feira.",
+          "source": "TenisBrasil, 3/12",
+          "url": "https://tenisbrasil.uol.com.br/pigossi-elimina-favorita-alema-e-vai-as-quartas-no-wta-125-de-quito.html"
+        }
+      ]
+    }
+  ]
+}
