@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-06-0700-diaria",
+  "title": "Edição diária",
+  "cutoff": "2026-12-06T07:00:00-03:00",
+  "timezone": "America/Sao_Paulo",
+  "sections": [
+    {
+      "name": "Economia",
+      "stories": [
+        {
+          "headline": "Pobreza cai a 24,8% em 2025, menor nível da série do IBGE",
+          "summary": "O indicador é o mais baixo desde o início da série, em 2012. A extrema pobreza ficou em 4,6%, segundo a Síntese de Indicadores Sociais divulgada na sexta-feira.",
+          "source": "Agência Brasil, 4/12",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-pobreza-atinge-menor-valor-da-serie-historica"
+        },
+        {
+          "headline": "Governo detalha jornadas e repouso em regimes especiais de trabalho",
+          "summary": "A regulamentação prevê condições específicas para atividades com jornadas diferenciadas. Na transição aplicável a essas atividades, acordos coletivos podem prever compensação com limite de 36 horas semanais a partir de 16 de dezembro, assegurados dois dias de repouso por semana.",
+          "source": "Ministério do Trabalho e Emprego, 4/12",
+          "url": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/governo-federal-regulamenta-jornada-de-trabalho-e-repouso-semanal-em-regimes-especiais"
+        },
+        {
+          "headline": "Ferrovia entre Bahia e Peru ainda depende de estudos de viabilidade",
+          "summary": "O projeto busca conectar Ilhéus ao porto peruano de Chancay. Os estudos conjuntos de Brasil e China avaliam viabilidade econômica e impactos sociais e ambientais. O trecho peruano que atravessaria os Andes ainda não entrou em estudo, segundo a reportagem.",
+          "source": "Agência Brasil, 5/12",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/do-peru-bahia-ferrovia-transoceanica-podera-fortalecer-exportacoes"
+        },
+        {
+          "headline": "Copom e Fed concentram a agenda de juros da semana",
+          "summary": "Os dois comitês se reúnem na terça e na quarta-feira, dias 8 e 9. Na sexta-feira, dia 11, o IBGE divulga o IPCA de novembro. São datas de divulgação, não projeções de decisão ou de inflação.",
+          "source": "Safras & Mercado, 4/12",
+          "url": "https://safras.com.br/entre-7-e-11-de-dezembro-confira-os-destaques-da-agenda-agro/"
+        }
+      ]
+    },
+    {
+      "name": "Previdência",
+      "stories": [
+        {
+          "headline": "Pluria efetiva incorporação da Fundação Elos",
+          "summary": "A incorporação foi efetivada em 1º de dezembro e é a primeira etapa operacional do projeto de consolidação. A Eletros informou que a operação não altera, neste momento, a administração de seus próprios planos.",
+          "source": "Eletros, 1/12",
+          "url": "https://eletros.com.br/noticias/pluria-avanca-em-seu-processo-de-consolidacao-com-primeira-incorporacao/"
+        },
+        {
+          "headline": "Previc lança guia de comunicação para fundos de pensão",
+          "summary": "O guia apresentado na sexta-feira orienta a aplicação das regras de atendimento já existentes. Aborda linguagem simples, acessibilidade, ouvidoria e participação da gestão na comunicação com participantes e assistidos.",
+          "source": "Abrapp, 4/12, 18h",
+          "url": "https://blog.abrapp.org.br/blog/conexoes-previc-promove-lancamento-do-guia-de-melhores-praticas-na-comunicacao-para-as-efpc/"
+        },
+        {
+          "headline": "DeRE abre envio de novembro; obrigação varia conforme a entidade",
+          "summary": "O ambiente de produção beta recebe os eventos periódicos de novembro até 15/12, quando exigíveis. O manual prevê apenas o evento cadastral D-1001 para EFPC abrangidas pela não incidência de IBS e CBS; outras operações podem exigir análise específica.",
+          "source": "Receita Federal e CGIBS, 4/12; Manual v1.4.0",
+          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/ambiente-de-producao-beta-da-dere-passa-a-receber-os-eventos-mensais-nesta-sexta-feira-04-12"
+        },
+        {
+          "headline": "Prazo de 10 de dezembro importa para entes com parcelamento já formalizado",
+          "summary": "O Ministério da Previdência orienta a comprovação das condições da EC 136 até 10/12. A lei autorizativa ainda pode ser apresentada nesse prazo se o parcelamento tiver sido formalizado no Cadprev até 31/8. Não é uma nova janela de adesão.",
+          "source": "Ministério da Previdência Social, 1/12; prazo de 10/12",
+          "url": "https://www.gov.br/previdencia/pt-br/assuntos/rpps/acontece-na-srpps/informativo-mensal-dos-rpps-edicao-lxxv-nov-2026"
+        }
+      ]
+    },
+    {
+      "name": "Esportes",
+      "stories": [
+        {
+          "headline": "Grêmio e Palmeiras decidem a Copa do Brasil hoje em Brasília",
+          "summary": "O Mané Garrincha recebe às 16h a primeira decisão em jogo único da história da competição. O Grêmio busca o sexto título; o Palmeiras, o quinto.",
+          "source": "CBF, tabela para 6/12",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil/copa-brasil-masculino/gremio-e-palmeiras-decidem-copa-do-brasil-2026-no-dia-6-de-dezembro-as-16-h"
+        },
+        {
+          "headline": "Hadjar conquista primeira pole e larga na frente em Abu Dhabi",
+          "summary": "O francês da Red Bull marcou 1min23s956, seguido por Kimi Antonelli e George Russell, da Mercedes. A corrida em Yas Marina encerra a temporada neste domingo às 10h de Brasília.",
+          "source": "Fórmula 1, 5/12; agenda de 6/12",
+          "url": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/qualifying"
+        },
+        {
+          "headline": "Laura Pigossi é vice nas duplas no WTA 125 de Quito",
+          "summary": "A brasileira e Darja Semenistaja perderam a final para Zhibek Kulambayeva e Valeriya Strakhova por 6/4, 4/6 e 10–6. Em simples, Pigossi caiu na semifinal por 6/3 e 6/2 diante de Ipek Oz.",
+          "source": "TenisBrasil, 5/12",
+          "url": "https://tenisbrasil.uol.com.br/pigossi-volta-ao-top-100-nas-duplas-com-vice-em-quito.html"
+        },
+        {
+          "headline": "Palmeiras vence Bragantino e conquista o Paulista Sub-17",
+          "summary": "A equipe fez 2 a 0 no jogo de volta em Barueri. Como havia vencido por 5 a 0 na ida, fechou a final com 7 a 0 no agregado.",
+          "source": "Palmeiras, 5/12, 11h48",
+          "url": "https://www.palmeiras.com.br/noticias/7-a-0-no-agregado-verdao-vence-red-bull-bragantino-e-conquista-paulista-sub-17/"
+        }
+      ]
+    }
+  ]
+}
