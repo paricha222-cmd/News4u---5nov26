@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-07-0700-diaria",
+  "title": "Edição diária",
+  "cutoff": "2026-12-07T07:00:00-03:00",
+  "timezone": "America/Sao_Paulo",
+  "sections": [
+    {
+      "name": "Economia",
+      "stories": [
+        {
+          "headline": "Governo deve enviar nova etapa do ajuste fiscal ao Congresso",
+          "summary": "Segundo a CNN, o Executivo pretende apresentar nesta segunda-feira a PEC, com tramitação a começar pelo Senado. A equipe econômica quer aprová-la antes da votação do Orçamento de 2027, prevista para 17/12. O protocolo não estava confirmado no fechamento.",
+          "source": "CNN Brasil, 7/12, 4h10",
+          "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-deve-enviar-pec-do-ajuste-fiscal-ao-congresso-nesta-segunda-7/"
+        },
+        {
+          "headline": "Fazenda firma parcerias para estruturar o mercado regulado de carbono",
+          "summary": "Os acordos com B3, CVM e parceiros internacionais tratam de registro, rastreabilidade e futura negociação dos ativos do sistema. É uma etapa de preparação da infraestrutura, não o início das negociações.",
+          "source": "Ministério da Fazenda, atualizado em 5/12",
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/fazenda-assina-acordos-e-detalha-infraestrutura-do-mercado-regulado-de-carbono-em-evento-na-b3"
+        },
+        {
+          "headline": "Mercosul e União Europeia fazem primeira reunião do Conselho de Comércio",
+          "summary": "Em Montevidéu, o Brasil informou avanço de 16,2% na corrente comercial com a UE nos primeiros seis meses de aplicação do acordo provisório, ante igual período de 2025. Também manifestou preocupação com restrições europeias a produtos agrícolas e siderúrgicos.",
+          "source": "MRE, MDIC e Mapa, 4/12",
+          "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/2026/dezembro/reuniao-do-conselho-de-comercio-do-acordo-provisorio-de-comercio-mercosul-uniao-europeia-nota-conjunta-mre-mdic-mapa/"
+        },
+        {
+          "headline": "Banco do Brasil mantém nota máxima em avaliação climática",
+          "summary": "Na avaliação ambiental de 2026 do CDP, o BB manteve a nota máxima em clima pelo terceiro ano seguido. Em florestas e segurança hídrica, passou de B para A-.",
+          "source": "Agência Brasil, 6/12",
+          "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/bb-alcanca-resultado-historico-em-avaliacao-socioambiental"
+        }
+      ]
+    },
+    {
+      "name": "Previdência",
+      "stories": [
+        {
+          "headline": "Consulta de margem consignável entra em produção para fundos de pensão",
+          "summary": "A Dataprev liberou em 4/12 o ambiente do Crédito do Trabalhador para EFPC e cooperativas. Para operar, cada instituição ainda precisa de habilitação no MTE, contrato com a Dataprev e homologação concluída.",
+          "source": "Abrapp, com comunicado da Dataprev, 4/12",
+          "url": "https://blog.abrapp.org.br/blog/credito-do-trabalhador-plataforma-para-consultas-da-margem-consignavel-entra-em-producao/"
+        },
+        {
+          "headline": "Juazeiro prevê reunião sobre aposentadoria de agentes de saúde e endemias",
+          "summary": "O instituto municipal marcou para hoje, às 10h, uma reunião com sindicatos sobre a EC 140. O grupo de trabalho deve mapear servidores elegíveis e preparar estudos e proposta legislativa. O encontro não equivale à regulamentação municipal.",
+          "source": "Instituto de Previdência de Juazeiro, 30/11; agenda de 7/12",
+          "url": "https://ipj.ba.gov.br/noticias/ipj-e-secretaria-de-saude-avancam-nas-discussoes-sobre-novas-regras-de-aposentadoria-para-acs-e-ace"
+        },
+        {
+          "headline": "INSS alcança nível 3 em integridade pública",
+          "summary": "A CGU validou o nível 3 do modelo federal de integridade do instituto. A avaliação reúne 71 requisitos de estrutura, governança e acompanhamento. A classificação se refere às práticas de gestão, não aos resultados do atendimento.",
+          "source": "INSS, 4/12",
+          "url": "https://www.gov.br/inss/pt-br/noticias/inss-alcanca-nivel-3-em-integridade-publica-reconhecido-pela-cgu"
+        },
+        {
+          "headline": "Sirc Web vai exigir certificado A3 no acesso de cartórios",
+          "summary": "O comunicado fixa a exigência para 15/04/2027. O envio direto de registros pelo sistema próprio da serventia via Web Service segue sem a nova exigência. O comunicado não anuncia mudança nas consultas institucionais dos RPPS.",
+          "source": "SIRC e INSS, comunicado de 3/12",
+          "url": "https://www.sirc.gov.br/comunicado-no-09-2026/"
+        }
+      ]
+    },
+    {
+      "name": "Esportes",
+      "stories": [
+        {
+          "headline": "Palmeiras vence Grêmio e conquista a Copa do Brasil pela quinta vez",
+          "summary": "Flaco López e Jhon Arias marcaram na vitória por 2 a 1 em Brasília, na primeira final em jogo único do torneio. O título coloca o Palmeiras diante do Flamengo na Supercopa Rei de 2027.",
+          "source": "CBF, 6/12",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/copa-brasil-masculino/a/palmeiras-e-penta-da-copa-do-brasil"
+        },
+        {
+          "headline": "Verstappen vence em Abu Dhabi na despedida da temporada de F1",
+          "summary": "Oscar Piastri e Kimi Antonelli completaram o pódio em Yas Marina. Isack Hadjar, que saiu da pole, terminou em oitavo. Entre os brasileiros, Rafael Câmara foi 15º e Gabriel Bortoleto abandonou.",
+          "source": "Fórmula 1, classificação de 6/12",
+          "url": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result"
+        },
+        {
+          "headline": "Ipek Oz conquista o WTA 125 de Quito",
+          "summary": "A turca venceu Darja Semenistaja por 6/1 e 6/0 na final de simples. Oz havia eliminado a brasileira Laura Pigossi na semifinal.",
+          "source": "WTA, chave de 6/12",
+          "url": "https://www.wtatennis.com/tournaments/1118/quito/2026/draws/"
+        },
+        {
+          "headline": "Palmeiras enfrenta o Toluca na quarta pela Copa Intercontinental",
+          "summary": "Os campeões da Libertadores e da Concacaf se enfrentam em Doha no dia 9, às 14h de Brasília, no Dérbi das Américas.",
+          "source": "Palmeiras, calendário para 9/12",
+          "url": "https://palmeiras.com.br/calendario/"
+        }
+      ]
+    }
+  ]
+}
