@@ -11,7 +11,11 @@ antes de publicar, o editor deve consultar as fontes e conferir cada afirmação
 2. Usar `edicoes/2026-11-05-1100-extra.json` como exemplo do esquema.
    Criar novo ID `AAAA-MM-DD-HHMM-tipo`, com fechamento de Brasília e fontes
    HTTPS diretas. Preservar a manchete, resumo, fonte e URL que serão enviados
-   no dot. As três editorias são Economia, Previdência e Esportes.
+   no dot. As editorias são Economia, Previdência e Esportes e, a partir da
+   edição diária de 09/12/2026, Inteligência Artificial, nesta ordem. Inclua
+   três notas verificadas de IA por diária. Se houver menos fatos confiáveis,
+   informe a limitação na nota da editoria, sem preencher com rumores ou
+   notícias repetidas. As edições anteriores permanecem como publicadas.
 3. Executar `python scripts/publicar_edicao.py edicoes/ID.json`.
 4. Executar `python -m unittest discover -s tests -v` e repetir o comando
    do passo 3 com `--check`. Revisar a apresentação em desktop e celular.

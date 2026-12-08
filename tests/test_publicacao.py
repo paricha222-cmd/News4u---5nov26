@@ -30,6 +30,46 @@ class PublicationTests(unittest.TestCase):
             for story in section['stories']:
                 for key in ['headline','summary','source','url']:
                     self.assertIn(story[key], md)
+    def add_ai_section(self, count=3):
+        self.data.update(id='2026-12-09-0700-diaria', cutoff='2026-12-09T07:00:00-03:00')
+        stories = [
+            dict(headline=f'Notícia de IA de teste {i}', summary='Conteúdo fictício para teste.',
+                 source='Fonte de teste', url=f'https://example.com/ia/{i}')
+            for i in range(count)
+        ]
+        self.data['sections'].append(dict(name='Inteligência Artificial', stories=stories))
+    def test_ai_appears_in_home_archive_and_dot_without_rewriting_earlier_edition(self):
+        old = p.build(self.data, self.root)
+        old_page = (self.root/old['html_path']).read_bytes()
+        self.add_ai_section()
+        m = p.build(self.data, self.root)
+        p.build(self.data, self.root, check=True)
+        html = (self.root/m['html_path']).read_text()
+        md = (self.root/m['markdown_path']).read_text()
+        self.assertIn('<h2>Inteligência Artificial</h2>', html)
+        self.assertIn('**Inteligência Artificial**', md)
+        for i in range(3):
+            for dest in (html, md):
+                self.assertIn(f'https://example.com/ia/{i}', dest)
+        self.assertEqual(html, (self.root/'index.html').read_text())
+        self.assertEqual(old_page, (self.root/old['html_path']).read_bytes())
+        self.assertIn('repeat(2,minmax(0,1fr))', html)
+        self.assertIn('@media(max-width:800px)', html)
+    def test_new_daily_requires_ai_section(self):
+        self.add_ai_section()
+        self.data['sections'].pop()
+        with self.assertRaisesRegex(ValueError, 'Inteligência Artificial'):
+            p.validate(self.data)
+    def test_ai_allow_shortfall_only_with_note(self):
+        self.add_ai_section(2)
+        with self.assertRaisesRegex(ValueError, 'três notícias'):
+            p.validate(self.data)
+        self.data['sections'][-1]['note'] = 'Somente duas notícias verificadas no fechamento.'
+        p.validate(self.data)
+    def test_ai_rejects_more_than_three(self):
+        self.add_ai_section(4)
+        with self.assertRaisesRegex(ValueError, 'três notícias'):
+            p.validate(self.data)
     def test_repeated_execution_is_idempotent(self):
         self.assertEqual(p.build(self.data,self.root), p.build(self.data,self.root))
     def test_cannot_overwrite_archive(self):
