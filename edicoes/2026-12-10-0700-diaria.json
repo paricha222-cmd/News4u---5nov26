@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-10-0700-diaria",
+  "title": "Edição diária",
+  "cutoff": "2026-12-10T07:00:00-03:00",
+  "timezone": "America/Sao_Paulo",
+  "sections": [
+    {
+      "name": "Economia",
+      "stories": [
+        {
+          "headline": "Copom mantém a Selic em 13,75% ao ano",
+          "summary": "O comitê manteve a taxa por unanimidade na última reunião de 2026. Foi a segunda manutenção consecutiva.",
+          "source": "Agência Brasil, 9/12",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida"
+        },
+        {
+          "headline": "Fed eleva juros para a faixa de 4% a 4,25%",
+          "summary": "O banco central dos Estados Unidos elevou a taxa em 0,25 ponto percentual por unanimidade. O comunicado destacou a atividade forte e a inflação ainda elevada.",
+          "source": "Federal Reserve, 9/12",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+        },
+        {
+          "headline": "Câmara aprova pacote fiscal; texto segue ao Senado",
+          "summary": "O PL 6.155/2026 prevê uma contribuição de 5% sobre a receita bruta obtida no Brasil pelas grandes empresas de tecnologia. A aprovação na Câmara não torna a cobrança vigente.",
+          "source": "Agência Câmara, 9/12; atualizado em 10/12",
+          "url": "https://www.camara.leg.br/noticias/1328054-camara-aprova-projeto-do-ajuste-fiscal-que-taxa-big-techs-e-rejeita-liberacao-de-cigarros-eletronicos"
+        },
+        {
+          "headline": "Ibovespa sobe 0,23% e dólar recua no dia das decisões de juros",
+          "summary": "O Ibovespa encerrou o pregão de quarta (9) aos 168.112,33 pontos. O dólar comercial fechou abaixo de R$ 5,70, segundo a Agência Brasil.",
+          "source": "Agência Brasil, 9/12",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-070-e-fecha-abaixo-de-r-570-em-dia-de-copom"
+        }
+      ]
+    },
+    {
+      "name": "Previdência",
+      "stories": [
+        {
+          "headline": "Perícia previdenciária pode ser feita em casa ou no hospital",
+          "summary": "O Ministério detalhou a perícia externa para quem tem dificuldade de locomoção ou enfrenta barreiras de acesso à agência. O segurado ou seu representante deve apresentar documentação, e o pedido passa por avaliação. Estar acamado não é condição para solicitar.",
+          "source": "Ministério da Previdência Social, 9/12",
+          "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/pericia-medica-podera-ser-realizada-em-casa-ou-no-hospital-para-segurados-que-tiverem-dificuldade-de-locomocao"
+        },
+        {
+          "headline": "FUNCEF muda cálculo do IR na folha do REG/Replan Saldado",
+          "summary": "A partir da folha de dezembro, as contribuições extraordinárias para equacionar o déficit serão deduzidas da base do IR sobre os benefícios dos assistidos desse plano, com ou sem ação judicial. A mudança na folha não implica restituição retroativa automática.",
+          "source": "FUNCEF, 9/12",
+          "url": "https://www.funcef.com.br/noticias/funcef-adota-deducao-no-imposto-de-renda-no-reg-replan-saldado/"
+        },
+        {
+          "headline": "FUNCEF reduz taxa de carregamento de três planos em 2027",
+          "summary": "A alíquota cai de 2,95% para 2,50% em 1º de janeiro para participantes ativos do Novo Plano, do REB e do REG/Replan Não Saldado. A mudança anunciada é de 0,45 ponto percentual.",
+          "source": "FUNCEF, 8/12",
+          "url": "https://www.funcef.com.br/noticias/funcef-anuncia-reducao-de-15-na-taxa-de-carregamento-para-2027/"
+        },
+        {
+          "headline": "Previdência e ABIN formalizam plano de inteligência contra fraudes",
+          "summary": "Assinado na segunda (7), o plano aproxima a área de inteligência da Previdência do Sistema Brasileiro de Inteligência. O anúncio trata de cooperação institucional, sem mudar regras de concessão de benefícios.",
+          "source": "Ministério da Previdência Social, 8/12",
+          "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/mps-e-abin-assinam-plano-para-fortalecer-inteligencia-previdenciaria-e-combater-fraudes"
+        }
+      ]
+    },
+    {
+      "name": "Esportes",
+      "stories": [
+        {
+          "headline": "Palmeiras vence Toluca e avança no Intercontinental",
+          "summary": "Flaco López e Ramón Sosa marcaram na vitória por 2 a 1 em Doha. O Palmeiras conquistou o Dérbi das Américas e enfrenta o Mamelodi Sundowns na próxima fase.",
+          "source": "Palmeiras, 9/12",
+          "url": "https://www.palmeiras.com.br/noticias/palmeiras-vence-toluca-por-2-a-1-e-conquista-trofeu-derbi-das-americas-da-fifa/"
+        },
+        {
+          "headline": "Real Madrid vence Arsenal e garante vaga entre os oito primeiros",
+          "summary": "O Real venceu por 4 a 2 em Londres. Mbappé marcou duas vezes e o clube espanhol chegou a seis vitórias em seis jogos na fase de liga da Champions.",
+          "source": "Real Madrid, 9/12",
+          "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/cronicas/cronica-arsenal-real-madrid-j6-champions-09-12-2026"
+        },
+        {
+          "headline": "Fórmula 1 divulga os horários de largada de 2027",
+          "summary": "A temporada de 24 etapas começa no Bahrein em 14 de março. O GP de São Paulo está marcado para 7 de novembro, com largada às 14h locais.",
+          "source": "Fórmula 1, 9/12",
+          "url": "https://www.formula1.com/en/latest/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G"
+        },
+        {
+          "headline": "Australian Open divulga listas de inscritos para 2027",
+          "summary": "Alexander Zverev, Carlos Alcaraz e Elena Rybakina estão nas listas do torneio de janeiro em Melbourne. Segundo a organização, Jannik Sinner está fora após uma cirurgia no joelho.",
+          "source": "Australian Open, 9/12",
+          "url": "https://ausopen.com/articles/news/australian-open-2027-entry-lists-revealed"
+        }
+      ]
+    },
+    {
+      "name": "Inteligência Artificial",
+      "stories": [
+        {
+          "headline": "Google leva o Nano Banana 3 ao Flow",
+          "summary": "A atualização permite selecionar e editar objetos em imagens, separar elementos em camadas e gerar recortes com fundo transparente. O anúncio é de recursos para imagens, não de um novo modelo de vídeo.",
+          "source": "Google, 8/12",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/"
+        },
+        {
+          "headline": "Meta lança Muse Ember 1.1 para programação e automação",
+          "summary": "A Meta anunciou uma versão compacta para código e tarefas que usam ferramentas em várias etapas. Os ganhos divulgados vêm de testes apresentados pela empresa e não garantem o mesmo desempenho em outras aplicações.",
+          "source": "Meta AI Research, 8/12",
+          "url": "https://research.meta.ai/blog/muse-ember-1-1"
+        },
+        {
+          "headline": "MedGemma 2 amplia ferramentas para quem desenvolve IA em saúde",
+          "summary": "O Google disponibilizou dois tamanhos de modelo. Eles foram projetados para aplicações que trabalham com imagens médicas, registros clínicos e ferramentas externas. A disponibilidade para desenvolvedores não equivale a validação clínica nem a autorização regulatória.",
+          "source": "Google Research, 3/12",
+          "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
+        }
+      ]
+    }
+  ]
+}
