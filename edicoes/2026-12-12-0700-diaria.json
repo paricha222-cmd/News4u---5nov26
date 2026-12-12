@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-12-0700-diaria",
+  "title": "Edição diária",
+  "cutoff": "2026-12-12T07:00:00-03:00",
+  "timezone": "America/Sao_Paulo",
+  "sections": [
+    {
+      "name": "Economia",
+      "stories": [
+        {
+          "headline": "IPCA sobe 0,36% em novembro e chega a 4,82% em 12 meses",
+          "summary": "A inflação oficial acumula 4,47% no ano. O tomate foi o item de maior impacto individual no índice de novembro, segundo o IBGE.",
+          "source": "Agência Gov / IBGE, 11/12",
+          "url": "https://agenciagov.ebc.com.br/noticias/202612/inflacao-fica-em-0-36-em-novembro"
+        },
+        {
+          "headline": "Ibovespa perde 3% na semana; dólar termina a sexta a R$ 5,75",
+          "summary": "Na sexta-feira, o índice caiu 0,24% e fechou aos 165.174,38 pontos. A moeda americana recuou no dia, mas acumulou alta de 0,74% na semana.",
+          "source": "Agência Brasil, 11/12",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-575-nesta-sexta-feira-mas-sobe-074-na-semana"
+        },
+        {
+          "headline": "Congresso coloca a LDO de 2027 na pauta de terça-feira",
+          "summary": "O relatório aprovado na Comissão Mista de Orçamento será analisado em sessão conjunta marcada para 15 de dezembro. O texto prevê meta de superávit primário de R$ 73,22 bilhões, equivalente a 0,5% do PIB.",
+          "source": "Agência Senado, 11/12",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/11/ldo-de-2027-e-vetos-presidenciais-estao-na-pauta-do-congresso-na-terca"
+        },
+        {
+          "headline": "Confiança da indústria melhora, mas segue abaixo de 50 pontos",
+          "summary": "O índice da CNI subiu de 40,2 para 42,2 pontos em dezembro. A sondagem indica melhora na percepção dos empresários, sem que o indicador tenha saído do campo de falta de confiança.",
+          "source": "CNI, 11/12",
+          "url": "https://noticias.portaldaindustria.com.br/noticias/economia/industria-completa-2-anos-de-pessimismo-alerta-cni/"
+        }
+      ]
+    },
+    {
+      "name": "Previdência",
+      "stories": [
+        {
+          "headline": "Mutirão de perícia médica oferece mais de 7 mil vagas neste fim de semana",
+          "summary": "Os atendimentos de 12 e 13 de dezembro abrangem 11 estados. É necessário agendar pelo Meu INSS ou pela Central 135; datas e vagas variam por cidade.",
+          "source": "Ministério da Previdência Social, 10/12",
+          "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/mutirao-de-atendimentos-da-pericia-medica-federal-oferece-mais-de-7-mil-vagas-neste-fim-de-semana-12-e-13/"
+        },
+        {
+          "headline": "Dataprev orienta RPPS sobre nova contratação do COMPREV",
+          "summary": "O guia detalha como abrir uma nova contratação no Marketplace ao fim do contrato vigente e como validar os responsáveis pela assinatura. A data de vencimento deve ser conferida no contrato de cada ente.",
+          "source": "Ministério da Previdência Social, 9/12, atualizado em 10/12",
+          "url": "https://www.gov.br/previdencia/pt-br/assuntos/rpps/destaques/comprev-confira-as-orientacoes-da-dataprev-para-nova-contratacao"
+        },
+        {
+          "headline": "Abrapp e SEST discutem participação feminina na governança das EFPC",
+          "summary": "A reunião de sexta-feira discutiu como ampliar a representação de mulheres em órgãos de governança dos fundos de pensão patrocinados por estatais. O encontro não anunciou uma nova obrigação para as entidades.",
+          "source": "Abrapp, 11/12",
+          "url": "https://blog.abrapp.org.br/blog/abrapp-participa-de-reuniao-com-sest-para-discutir-ampliacao-da-participacao-feminina-nos-orgaos-de-governanca/"
+        },
+        {
+          "headline": "Guia da Abrapp reúne canais oficiais de 87 fundos de pensão",
+          "summary": "A entidade convidou outras EFPC a aderir ao guia público, que reúne canais de atendimento, autoatendimento e ouvidoria. A adesão é voluntária.",
+          "source": "Abrapp, 10/12",
+          "url": "https://blog.abrapp.org.br/blog/sua-entidade-pode-aderir-ao-guia-de-canais-de-relacionamento-das-efpc/"
+        }
+      ]
+    },
+    {
+      "name": "Esportes",
+      "stories": [
+        {
+          "headline": "Brasil estreia contra a Nova Zelândia na Copa Feminina de 2027",
+          "summary": "O jogo de abertura será em 24 de junho, no Maracanã. Coreia do Norte e a vencedora da repescagem entre Áustria e El Salvador completam o Grupo A.",
+          "source": "CBF, 11/12",
+          "url": "https://www.cbf.com.br/selecao-brasileira/noticias/selecao-feminina-principal/a/selecao-brasileira-conhece-adversarias-na-copa-do-mundo-feminina-de-2027"
+        },
+        {
+          "headline": "Flamengo anuncia Joaquín Papa como técnico",
+          "summary": "O uruguaio, que comandava o Independiente del Valle, acertou por dois anos. Eduardo Barroca será o coordenador técnico.",
+          "source": "Flamengo, 11/12",
+          "url": "https://www.flamengo.com.br/noticias/futebol/joaquin-papa-e-o-novo-tecnico-do-flamengo-1"
+        },
+        {
+          "headline": "McLaren de 2027 é leiloada por mais de US$ 9 milhões antes de ser construída",
+          "summary": "O futuro MCL41 foi o lote mais caro do leilão em Abu Dhabi, vendido por US$ 9.005.000, segundo a organizadora.",
+          "source": "RM Sotheby’s, 11/12",
+          "url": "https://rmsothebys.com/media-center/press-releases/ad26-results/"
+        },
+        {
+          "headline": "Leonardo Storck chega à primeira semifinal profissional aos 17 anos",
+          "summary": "No Challenger do Rio, o brasileiro venceu o argentino Lorenzo Rodriguez por 7/6 (7–5) e 7/5. Agora enfrenta o espanhol Oriol Roca Batalla, cabeça de chave número 1.",
+          "source": "TenisBrasil, 11/12",
+          "url": "https://tenisbrasil.uol.com.br/storck-mantem-embalo-e-faz-sua-primeira-semifinal-como-profissional.html"
+        }
+      ]
+    },
+    {
+      "name": "Inteligência Artificial",
+      "stories": [
+        {
+          "headline": "OpenAI disponibiliza o GPT-6.3 Astra na API",
+          "summary": "O novo modelo é voltado a tarefas de programação, análise e pesquisa. O anúncio confirma a oferta para integração via API; não significa acesso a todas as funções em todos os planos do ChatGPT.",
+          "source": "OpenAI, 11/12",
+          "url": "https://help.openai.com/en/articles/9624314-model-release-notes"
+        },
+        {
+          "headline": "Novas versões da OpenAI para saúde chegam à API",
+          "summary": "Três configurações voltadas à saúde foram liberadas na Responses API para clientes elegíveis. Com busca habilitada, podem consultar um índice de evidências médicas. É uma ferramenta de pesquisa e apoio, não uma validação clínica nem substituto do julgamento profissional.",
+          "source": "OpenAI, 11/12",
+          "url": "https://help.openai.com/en/articles/20001656-healthcare-model-configurations-in-the-openai-api"
+        },
+        {
+          "headline": "Google DeepMind testa IA para reduzir sobrecarga em redes elétricas",
+          "summary": "Em simulações de redes sintéticas, o modelo CANOS-PST reduziu em 31% a sobrecarga total nas linhas em um dos cenários, com resultado semelhante ao de um otimizador tradicional e menor tempo de cálculo. O teste não foi feito em operação real.",
+          "source": "Google DeepMind, 11/12",
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+        }
+      ]
+    }
+  ]
+}
