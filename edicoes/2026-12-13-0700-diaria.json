@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-13-0700-diaria",
+  "title": "Edição diária",
+  "cutoff": "2026-12-13T07:00:00-03:00",
+  "timezone": "America/Sao_Paulo",
+  "sections": [
+    {
+      "name": "Economia",
+      "stories": [
+        {
+          "headline": "Congresso promulga emenda do ajuste fiscal",
+          "summary": "A Emenda Constitucional 143, originada na PEC 26/2026, prevê gatilhos de contenção de gastos federais quando a dívida pública sobe em relação ao PIB. A estimativa de impacto fiscal divulgada no Congresso é uma projeção, não uma economia realizada.",
+          "source": "Agência Senado, 11/12",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/11/congresso-promulga-emenda-do-ajuste-que-pode-poupar-r-1-trilhao-em-10-anos"
+        },
+        {
+          "headline": "Indicador de atividade do Banco Central sobe 0,1% em outubro",
+          "summary": "O IBC-Br avançou 0,1% frente a setembro, com ajuste sazonal. A indústria recuou 0,2% e os serviços ficaram estáveis na leitura do BC. O indicador não substitui o PIB calculado pelo IBGE.",
+          "source": "Agência Brasil, 11/12",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/atividade-economica-cresce-01-em-outubro-informa-bc"
+        },
+        {
+          "headline": "INPC sobe 0,41% em novembro e acumula 4,89% em 12 meses",
+          "summary": "O índice acompanha a variação de preços para famílias de menor renda e é usado como referência em reajustes salariais. É uma medida diferente do IPCA.",
+          "source": "Agência Brasil, 11/12",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inpc-inflacao-que-corrige-salarios-acumula-489-em-12-meses"
+        },
+        {
+          "headline": "Desoneração federal de gasolina e etanol é prorrogada até 31/12",
+          "summary": "O governo estendeu a medida até o fim do ano. A redução de tributos não obriga os postos a baixar preços: o valor nas bombas também depende de custos e margens.",
+          "source": "Agência Brasil, 10/12",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-de-gasolina-e-etanol-e-prorrogada-ate-fim-do-ano"
+        }
+      ]
+    },
+    {
+      "name": "Previdência",
+      "stories": [
+        {
+          "headline": "PREVIC avalia os primeiros resultados da inscrição automática",
+          "summary": "Até março, 33 de 593 planos potencialmente elegíveis haviam alterado seus regulamentos, o que por si só não comprova início da operação. Em uma amostra de 14 planos, o crescimento mensal de participantes ativos acelerou 61,1%; o estudo não isolou o efeito da inscrição automática.",
+          "source": "PREVIC, 11/12",
+          "url": "https://www.gov.br/previc/pt-br/noticias/avaliacoes-de-resultado-regulatorio-mostram-avancos-na-supervisao-simplificacao-de-regras-e-adesao-aos-fundos-de-pensao"
+        },
+        {
+          "headline": "Parecer esclarece enquadramento de fundos com cogestão para RPPS",
+          "summary": "O Ministério da Previdência orienta que, nas situações em que se exige enquadramento em S1 ou S2, é preciso verificar o administrador ou o gestor do fundo. O enquadramento apenas do cogestor não atende ao requisito.",
+          "source": "Ministério da Previdência Social, parecer de 8/12",
+          "url": "https://www.gov.br/previdencia/pt-br/assuntos/rpps/destaques/parecer-sei-no-186-2026-mps-de-08-12-2026"
+        },
+        {
+          "headline": "ABIPEM e Itaú recebem inscrições para bolsas de formação em investimentos até sexta",
+          "summary": "O edital prevê 485 bolsas integrais para um curso avançado de 100 horas online. A retificação estendeu até 18/12, às 23h59 de Brasília, o prazo para inscrição e documentação. Na modalidade RPPS, o candidato precisa comprovar atuação formal na área de investimentos.",
+          "source": "ABIPEM, edital retificado",
+          "url": "https://www.abipem.org.br/programa-abipem-itau-retificacao-do-edital-amplia-criterios-de-inclusao-e-prorroga-inscricoes/"
+        },
+        {
+          "headline": "Ministério e INSS discutem processos de reabilitação profissional",
+          "summary": "O encontro de 10 e 11 de dezembro reuniu equipes para discutir integração de sistemas, fluxos de atendimento e diretrizes nacionais. O evento sistematizou propostas; não anunciou mudança imediata nas regras de acesso ao serviço.",
+          "source": "Ministério da Previdência Social, 11/12",
+          "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/encontro-nacional-debate-aprimoramento-da-politica-de-reabilitacao-profissional/"
+        }
+      ]
+    },
+    {
+      "name": "Esportes",
+      "stories": [
+        {
+          "headline": "Palmeiras perde nos pênaltis e se despede da Copa Intercontinental",
+          "summary": "Após 0 a 0 em Doha, o Mamelodi Sundowns venceu a disputa de pênaltis por 5 a 4. O clube sul-africano avança para enfrentar o Paris Saint-Germain na final, na quarta-feira.",
+          "source": "Palmeiras, 12/12",
+          "url": "https://www.palmeiras.com.br/noticias/palmeiras-e-superado-pelo-mamelodi-sundowns-nos-penaltis-e-se-despede-da-copa-intercontinental/"
+        },
+        {
+          "headline": "Liverpool e Leeds empatam sem gols na Premier League",
+          "summary": "O goleiro James Trafford fez seis defesas para o Leeds no empate em Anfield. O Liverpool perdeu a chance de encurtar a distância para o líder Arsenal antes do jogo deste domingo.",
+          "source": "Premier League, 12/12",
+          "url": "https://www.premierleague.com/en/news/4790953/key-talking-points-from-saturdays-matches/"
+        },
+        {
+          "headline": "FIA aprova orçamento de 2027 e cita acordo de governança da Fórmula 1",
+          "summary": "A assembleia aprovou orçamento operacional de € 8 milhões para 2027. A entidade incluiu o Acordo da Concórdia da F1 entre os fatores que ajudam a dar previsibilidade financeira, ao lado de contratos de outras categorias.",
+          "source": "FIA, 12/12",
+          "url": "https://www.fia.com/news/fia-general-assemblies-december-2026"
+        },
+        {
+          "headline": "Leonardo Storck cai na semifinal do Challenger do Rio",
+          "summary": "O brasileiro de 17 anos perdeu para o espanhol Oriol Roca Batalla, cabeça de chave número 1, por 6/3 e 6/1. Foi a primeira semifinal profissional de Storck.",
+          "source": "TenisBrasil, 12/12",
+          "url": "https://tenisbrasil.uol.com.br/veterano-espanhol-frustra-torcida-e-derrota-storck-na-semifinal-no-rio.html"
+        }
+      ]
+    },
+    {
+      "name": "Inteligência Artificial",
+      "stories": [
+        {
+          "headline": "Equipe abre pesos e dados do modelo matemático FM-Pochi-32B",
+          "summary": "Os autores publicaram também código e versões intermediárias do treinamento. Em uma avaliação própria corrigida por especialista, o modelo alcançou pontuação equivalente ao bronze nas provas da Olimpíada Internacional de Matemática de 2026; não foi um resultado oficial da competição.",
+          "source": "arXiv, preprint de 10/12",
+          "url": "https://arxiv.org/abs/2612.17241"
+        },
+        {
+          "headline": "Rótulo de IA reduz confiança em laudos idênticos num experimento",
+          "summary": "Estudantes consideraram os mesmos laudos ligeiramente menos confiáveis quando foram informados de que o texto vinha de IA. Todos os laudos haviam sido escritos por médicos. O experimento mede percepção, não a precisão clínica de laudos gerados por IA.",
+          "source": "npj Digital Medicine, 11/12",
+          "url": "https://www.nature.com/articles/s41746-026-03599-x.pdf#page=1"
+        },
+        {
+          "headline": "Detector do Google passa a ler credenciais de procedência de conteúdo",
+          "summary": "Além de procurar marcas d’água SynthID, a ferramenta passou a verificar credenciais C2PA em imagens, vídeos e áudios. O Google Cloud também anunciou disponibilidade geral da API de verificação para imagens. A ausência desses sinais não comprova origem humana.",
+          "source": "Google, 10/12",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+        }
+      ]
+    }
+  ]
+}
