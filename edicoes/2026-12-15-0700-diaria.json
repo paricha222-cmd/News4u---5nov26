@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-15-0700-diaria",
+  "title": "Edição diária",
+  "cutoff": "2026-12-15T07:00:00-03:00",
+  "timezone": "America/Sao_Paulo",
+  "sections": [
+    {
+      "name": "Economia",
+      "stories": [
+        {
+          "headline": "CMO eleva em R$ 15,1 bilhões a previsão de receitas do Orçamento de 2027",
+          "summary": "A comissão aprovou a revisão da estimativa de arrecadação, abaixo dos R$ 22 bilhões inicialmente projetados pelo governo para o pacote fiscal. O valor é uma previsão, não receita já arrecadada nem aprovação final do Orçamento.",
+          "source": "Agência Brasil, 14/12",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ajuste-fiscal-eleva-previsao-de-receitas-no-orcamento-em-r-151-bi"
+        },
+        {
+          "headline": "Focus aponta inflação de 5,20% em 2026 e crescimento de 0,70% em 2027",
+          "summary": "A mediana do IPCA de 2026 passou de 5,18% para 5,20%. Para 2027, a projeção do PIB recuou de 0,71% para 0,70%. Os números são expectativas do mercado reunidas pelo Banco Central, não projeções da autoridade monetária.",
+          "source": "Banco Central, Focus divulgado em 14/12",
+          "url": "https://www.bcb.gov.br/content/focus/focus/R20261211.pdf"
+        },
+        {
+          "headline": "Receita e Comitê Gestor do IBS reúnem regras de 18 documentos fiscais",
+          "summary": "O ato conjunto consolida regras sobre documentos fiscais eletrônicos na adaptação à reforma tributária do consumo. A Receita informa que a medida preserva as bases do trabalho de adaptação já feito pelas empresas.",
+          "source": "Receita Federal, 14/12",
+          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos"
+        },
+        {
+          "headline": "Dólar fecha a R$ 5,77 e Ibovespa recua 0,98%",
+          "summary": "O dólar comercial subiu 0,40% na segunda-feira. O Ibovespa fechou em 163.550,43 pontos, no menor nível de fechamento desde janeiro, com pressão de ações de mineradoras.",
+          "source": "Agência Brasil, 14/12",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-040-e-fecha-r-577-com-pressao-externa"
+        }
+      ]
+    },
+    {
+      "name": "Previdência",
+      "stories": [
+        {
+          "headline": "PREVIC reúne indicadores dos fundos de pensão em novo painel",
+          "summary": "O módulo Consolidado do Setor permite consultar dados de população, investimentos e governança e comparar entidades e planos. A novidade complementa as consultas por entidade e plano já disponíveis no PREVIC-Cidadão.",
+          "source": "PREVIC, 14/12",
+          "url": "https://www.gov.br/previc/pt-br/noticias/painel-previc-cidadao-agora-mostra-o-consolidado-do-setor"
+        },
+        {
+          "headline": "Mutirões da Perícia Médica Federal somam mais de 6 mil atendimentos",
+          "summary": "O Ministério da Previdência informou que a mobilização de 12 e 13 de dezembro ocorreu em 33 agências do INSS. O balanço é de atendimentos presenciais, não de benefícios concedidos.",
+          "source": "Ministério da Previdência Social, 14/12",
+          "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/mutiroes-registram-mais-de-6-mil-atendimentos-nos-dias-12-e-13-de-dezembro"
+        },
+        {
+          "headline": "Porto Ferreira recebe propostas de avaliação atuarial",
+          "summary": "A dispensa do PORTOPREV prevê avaliação anual, demonstrativo atuarial e estudos sob demanda, sem subcontratação. O aviso indica 15/12 como último dia, sem horário explícito.",
+          "source": "PORTOPREV, Dispensa 33/2026",
+          "url": "https://portoprev.sp.gov.br/licitacaoView/?id=85"
+        },
+        {
+          "headline": "São Miguel do Guaporé abre contratação de consultoria de investimentos",
+          "summary": "A dispensa estima R$ 51.600 por 12 meses, com relatórios e visitas trimestrais. O edital exige autorização da CVM para a empresa, indica exclusividade local ou regional para ME, EPP e MEI e marca a abertura para 18/12 às 8h de Brasília.",
+          "source": "IPMSMG, Dispensa 03/2026",
+          "url": "https://saomigueldoguapore.oxy.elotech.com.br/portaltransparencia/6/licitacoes/detalhes?entidade=6&exercicio=2026&tipoLicitacao=7&licitacao=3"
+        }
+      ]
+    },
+    {
+      "name": "Esportes",
+      "stories": [
+        {
+          "headline": "Espanyol e Celta empatam pela 16ª rodada do Espanhol",
+          "summary": "O Espanyol abriu o placar com Javi Hernández. Ilaix Moriba empatou na reta final, e o jogo desta segunda-feira terminou em 1 a 1.",
+          "source": "LaLiga, 14/12",
+          "url": "https://www.laliga.com/en-IN/match/temporada-2026-2027-laliga-ea-sports-rcd-espanyol-de-barcelona-rc-celta-16"
+        },
+        {
+          "headline": "FIA permite uso de GPUs em simulações aerodinâmicas da F1 a partir de 2028",
+          "summary": "A mudança nas regras de testes permite que equipes usem processadores gráficos, além dos processadores convencionais, em simulações do fluxo de ar. A decisão dá prazo para planejar investimentos em equipamentos.",
+          "source": "FIA, 10/12",
+          "url": "https://api.fia.com/news/rally-super-licences-and-new-era-v8s-formula-1-confirmed-final-fia-world-motor-sport-council"
+        },
+        {
+          "headline": "Hugo Calderano conquista o WTT Finals no tênis de mesa",
+          "summary": "O brasileiro venceu o japonês Shunsuke Togami por 4 sets a 3, de virada, na final em Hong Kong. Foi o primeiro título sul-americano na competição.",
+          "source": "Agência Brasil, 14/12",
+          "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/calderano-encerra-2026-com-titulo-inedito-para-o-pais-no-wtt-finals"
+        }
+      ]
+    },
+    {
+      "name": "Inteligência Artificial",
+      "stories": [
+        {
+          "headline": "OpenAI começa a liberar Skydive no aplicativo do ChatGPT para Mac",
+          "summary": "A ferramenta permite pedir por voz ou texto que a IA clique, digite e navegue em aplicativos, com acompanhamento do usuário. A distribuição inicial é para contas Pro elegíveis e Business Premium no macOS; o Windows ficou para depois.",
+          "source": "OpenAI, 14/12",
+          "url": "https://openai.com/index/meet-skydive/"
+        },
+        {
+          "headline": "Anthropic adia treinamento de grande porte após revisar avaliação de riscos",
+          "summary": "A empresa anunciou adiamento de pelo menos seis semanas para reforçar segurança e alinhamento. A avaliação interna descreve aceleração de pesquisa com humanos, não automação integral do desenvolvimento de IA.",
+          "source": "Anthropic, relatório de 10/12",
+          "url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf"
+        },
+        {
+          "headline": "Estudo usa agentes de IA para reduzir o tamanho de bibliotecas de software",
+          "summary": "Em nove repositórios abertos, a versão reescrita ficou 45,3% menor em tokens, em média, e passou nos 715 testes de comportamento selecionados. O resultado do pré-print não demonstra equivalência em todos os usos.",
+          "source": "Autores de Nanolize Code with Agents, arXiv, 07/12",
+          "url": "https://arxiv.org/abs/2612.10354"
+        }
+      ]
+    }
+  ]
+}
