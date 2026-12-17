@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-17-0700-diaria",
+  "title": "Edição diária",
+  "cutoff": "2026-12-17T07:00:00-03:00",
+  "timezone": "America/Sao_Paulo",
+  "sections": [
+    {
+      "name": "Economia",
+      "stories": [
+        {
+          "headline": "Começa a transição para a jornada de 42 horas semanais",
+          "summary": "A primeira etapa da redução da jornada entrou em vigor em 16/12. A regra geral prevê até 42 horas por semana e dois repousos remunerados, sem redução salarial. O limite passa a 40 horas em dezembro de 2027.",
+          "source": "Ministério do Trabalho e Emprego, atualizado em 16/12",
+          "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/perguntas-frequentes/escala-5x2/quais-sao-as-duas-grandes"
+        },
+        {
+          "headline": "Desenrola 3.0 com inclusão de MEIs segue para sanção",
+          "summary": "Na madrugada desta quinta-feira, a Câmara rejeitou as mudanças feitas pelo Senado e concluiu a votação. O texto mantém a renegociação para pessoas físicas e MEIs e segue para sanção presidencial.",
+          "source": "UOL, atualizado em 17/12 às 02h57",
+          "url": "https://economia.uol.com.br/noticias/redacao/2026/12/16/senado-desenrola-30-limpa-nome-pessoas-fisicas-meis.ghtm"
+        },
+        {
+          "headline": "Congresso tem LDO e Orçamento de 2027 na pauta",
+          "summary": "A sessão conjunta está prevista para hoje, às 12h de Brasília. A votação da proposta orçamentária no plenário depende da aprovação do relatório pela Comissão Mista de Orçamento.",
+          "source": "Agência Câmara, 16/12",
+          "url": "https://www.camara.leg.br/noticias/1330191-congresso-pode-votar-orcamento-de-2027-e-vetos-presidenciais-nesta-quinta-feira"
+        },
+        {
+          "headline": "Ibovespa sobe 0,70% e encerra sequência de quatro quedas",
+          "summary": "O índice fechou a quarta-feira em 163.610 pontos. O dólar à vista terminou praticamente estável, a R$ 5,7774, e o petróleo Brent avançou 3,62%, a US$ 86,18.",
+          "source": "Agência Brasil, 16/12",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibovespa-sobe-07-e-interrompe-sequencia-de-quatro-quedas"
+        }
+      ]
+    },
+    {
+      "name": "Previdência",
+      "stories": [
+        {
+          "headline": "Previdência anuncia R$ 15 milhões para pesquisa em IA",
+          "summary": "Em parceria com a Fundação CPQD, o Ministério pretende desenvolver, em 24 meses, ferramentas de apoio à análise de recursos previdenciários e à validação de dados de acidentes de trabalho para o FAP. O projeto é de pesquisa e desenvolvimento; as decisões finais seguem com os responsáveis humanos.",
+          "source": "Ministério da Previdência Social, 16/12",
+          "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/previdencia-social-tera-projeto-de-r-15-milhoes-para-desenvolvimento-de-solucoes-em-inteligencia-artificial"
+        },
+        {
+          "headline": "Conselho de Recursos analisa quase 1,1 milhão de processos em 2026",
+          "summary": "Segundo o Ministério, o estoque de análises pendentes há mais de 180 dias caiu de 280.555 em 2024 para 31.545 em 2026. Os números dizem respeito a recursos administrativos, não à fila inicial de pedidos de benefícios.",
+          "source": "Ministério da Previdência Social, 16/12",
+          "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/conselho-de-recursos-da-previdencia-social-bate-recorde-historico-e-analisa-quase-1-1-milhao-de-processos-em-2026"
+        },
+        {
+          "headline": "PrevPrêmios reconhece estudos sobre judicialização e inclusão",
+          "summary": "A segunda edição recebeu 59 inscrições. Sete trabalhos foram reconhecidos, entre premiados e menções honrosas, com pesquisas sobre temas como judicialização, inclusão previdenciária e sustentabilidade fiscal.",
+          "source": "Ministério da Previdência Social, 16/12",
+          "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/previdencia-social-premia-pesquisas-sobre-judicializacao-inclusao-previdenciaria-e-sustentabilidade-fiscal"
+        },
+        {
+          "headline": "INSS terá expediente reduzido nas vésperas de Natal e Ano Novo",
+          "summary": "As agências encerram o atendimento às 13h em 24 e 31 de dezembro e não abrem em 25 de dezembro e 1º de janeiro. O Meu INSS permanece disponível, e a Central 135 mantém o atendimento eletrônico nos feriados.",
+          "source": "INSS, 16/12",
+          "url": "https://www.gov.br/inss/pt-br/assuntos/confira-o-funcionamento-das-agencias-do-inss-neste-fim-de-ano"
+        }
+      ]
+    },
+    {
+      "name": "Esportes",
+      "stories": [
+        {
+          "headline": "PSG vence o Mamelodi Sundowns e conquista o bi da Intercontinental",
+          "summary": "Ferran Torres e Quentin Ndjantou marcaram no 2 a 0 da final no Catar. O Sundowns chegou à decisão após eliminar o Palmeiras nos pênaltis.",
+          "source": "Paris Saint-Germain, 16/12",
+          "url": "https://www.psg.fr/pt/partidos/futebol-masculino/2026/paris-vs-sundowns-2026-12-16"
+        },
+        {
+          "headline": "CBF confirma pausa nas competições nacionais durante o Mundial feminino",
+          "summary": "O calendário de 2027 não prevê partidas de torneios nacionais femininos entre 24 de junho e 25 de julho, período em que o Brasil sediará a Copa do Mundo.",
+          "source": "CBF, 16/12",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-feminino/a/cbf-oficializa-calendario-do-futebol-feminino-de-2027"
+        },
+        {
+          "headline": "Ferrari marca para 17 de fevereiro a apresentação do SF-27",
+          "summary": "A equipe anunciou o nome do carro de 2027 e prevê levá-lo à pista pela primeira vez no mesmo dia da apresentação.",
+          "source": "ge, 16/12",
+          "url": "https://ge.globo.com/motor/formula-1/noticia/2026/12/16/ferrari-revela-nome-e-data-de-lancamento-do-carro-da-f1-2027.ghtml"
+        },
+        {
+          "headline": "Brasil terá pelo menos cinco nomes no Australian Open juvenil",
+          "summary": "Victória Barros, Nauhany Silva, Maria Eduarda Carbone, Leonardo Storck e Livas Damázio estão na lista para o torneio em Melbourne, que começa em 23 de janeiro.",
+          "source": "TenisBrasil, 16/12",
+          "url": "https://tenisbrasil.uol.com.br/brasil-garante-cinco-representantes-no-australian-open-juvenil.html"
+        }
+      ]
+    },
+    {
+      "name": "Inteligência Artificial",
+      "stories": [
+        {
+          "headline": "Google apresenta dois modelos para conversas por voz em tempo real",
+          "summary": "O Gemini Live 1 está disponível para desenvolvedores e começa a chegar ao aplicativo Gemini. O Live Duplex 1, oferecido para experimentação no AI Studio e via API, permite que o sistema ouça enquanto fala, sem exigir turnos rígidos.",
+          "source": "Google, 16/12",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+        },
+        {
+          "headline": "Vanderbilt recebe US$ 5 milhões para pesquisar IA em hospitais",
+          "summary": "Dois financiamentos dos NIH apoiarão estudos sobre planejamento de altas e coordenação de equipes. A ferramenta de previsão de altas será testada em simulação, com validação prevista em outra instituição. O anúncio não demonstra melhora nos desfechos dos pacientes.",
+          "source": "Vanderbilt University Medical Center, 16/12",
+          "url": "https://news.vumc.org/2026/12/16/grants-support-you-chens-ai-research-to-improve-care/"
+        },
+        {
+          "headline": "Anthropic e Arm ampliam padrão para conectar IA a equipamentos físicos",
+          "summary": "A especificação desenvolvida com o Janelia Research Campus ganhou recursos de rede para abranger equipamentos como sensores e robôs. É um trabalho de padronização e integração, não um lançamento geral de dispositivos autônomos.",
+          "source": "Anthropic, 16/12",
+          "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+        }
+      ]
+    }
+  ]
+}
