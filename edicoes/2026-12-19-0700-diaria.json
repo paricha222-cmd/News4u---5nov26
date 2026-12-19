@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-19-0700-diaria",
+  "title": "Edição diária",
+  "cutoff": "2026-12-19T07:00:00-03:00",
+  "timezone": "America/Sao_Paulo",
+  "sections": [
+    {
+      "name": "Economia",
+      "stories": [
+        {
+          "headline": "Arrecadação federal bate recorde para novembro",
+          "summary": "A Receita Federal apurou R$ 253,9 bilhões, alta real de 6,84% sobre novembro de 2025. É o maior valor para o mês desde o início da série, em 1995.",
+          "source": "Agência Brasil, 18/12",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro"
+        },
+        {
+          "headline": "Déficit externo fica em US$ 4,4 bilhões em novembro",
+          "summary": "O déficit em transações correntes subiu de US$ 3,4 bilhões um ano antes. Em 12 meses, somou US$ 61,8 bilhões, ou 2,37% do PIB. O investimento direto no país teve ingresso líquido de US$ 11,3 bilhões no mês.",
+          "source": "Banco Central, 18/12",
+          "url": "https://www.bcb.gov.br/content/estatisticas/hist_estatisticassetorexterno/202612_Texto_de_estatisticas_do_setor_externo.pdf#page=2"
+        },
+        {
+          "headline": "Ibovespa fecha quase estável e dólar recua",
+          "summary": "O índice subiu 0,02% na sexta, para 165.061,41 pontos, e caiu 0,07% na semana. Segundo a B3, o dólar comercial recuou 0,32% no dia, para cerca de R$ 5,66.",
+          "source": "B3 Bora Investir, 18/12",
+          "url": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-fecha-praticamente-estavel-no-dia-e-na-semana-dolar-cai-a-r-565/"
+        },
+        {
+          "headline": "Banco do Japão eleva taxa de referência para 1,5%",
+          "summary": "A decisão foi aprovada por sete votos a dois. A nova diretriz para a taxa de curtíssimo prazo passa a valer na segunda-feira, 21/12.",
+          "source": "Banco do Japão, 18/12",
+          "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "name": "Previdência",
+      "stories": [
+        {
+          "headline": "Resultado final do ISP-RPPS 2026 avalia 2.131 entes",
+          "summary": "O Ministério publicou o resultado após examinar as impugnações, com dados do exercício de 2025. O número de entes com nota A passou de 32 para 64; o de entes com nota D caiu de 886 para 626.",
+          "source": "Ministério da Previdência Social, 17/12 à noite",
+          "url": "https://www.gov.br/previdencia/pt-br/assuntos/rpps/destaques/indice-de-situacao-previdenciaria-2013-isp-rpps-2026-divulgacao-do-resultado-final/"
+        },
+        {
+          "headline": "Rio Bonito institui previdência complementar para servidores",
+          "summary": "A Lei nº 2.885 foi publicada em 18/12. A vigência da lei não significa que o plano já esteja disponível: a Prefeitura informa que a implantação depende da seleção da entidade administradora e de regulamentação.",
+          "source": "Prefeitura de Rio Bonito, 18/12",
+          "url": "https://riobonito.rj.gov.br/nova-noticia-elementor-17/"
+        },
+        {
+          "headline": "INSS faz mutirão de avaliação social no DF, Amazonas e Amapá",
+          "summary": "Estão previstos 192 atendimentos neste sábado em Taguatinga, Manaus e Macapá. É necessário agendamento prévio pelo Meu INSS ou pelo telefone 135.",
+          "source": "INSS, 18/12",
+          "url": "https://www.gov.br/inss/pt-br/noticias/inss-oferece-192-vagas-para-avaliacao-social-no-norte-e-no-centro-oeste-neste-sabado-19/"
+        }
+      ]
+    },
+    {
+      "name": "Esportes",
+      "stories": [
+        {
+          "headline": "CBF limita a oito os estrangeiros por partida na Série A de 2027",
+          "summary": "O Conselho Técnico apresentou uma redução gradual: sete em 2028, seis em 2029 e cinco em 2030. A Série A de 2027 começa em 27 de janeiro e tem retorno previsto para 28 de julho após a pausa para a Copa Feminina.",
+          "source": "CBF, 18/12",
+          "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-a/a/conselho-tecnico-cbf-apresenta-novidades-do-brasileirao-de-2027"
+        },
+        {
+          "headline": "Copa Feminina de 2027 ultrapassa 1 milhão de ingressos vendidos",
+          "summary": "O total reúne as duas primeiras fases de venda e o programa de hospitalidade. A próxima fase abre às 10h de Brasília de segunda-feira, 21/12, com novos lotes para as 64 partidas, incluindo a abertura e a final.",
+          "source": "FIFA, 18/12",
+          "url": "https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/articles/over-one-million-tickets-sold"
+        },
+        {
+          "headline": "Williams mantém Luke Browning como reserva para 2027",
+          "summary": "O britânico segue na função na Fórmula 1 pelo segundo ano e também fará sua estreia nas 24 Horas de Daytona.",
+          "source": "Williams F1, 17/12",
+          "url": "https://www.williamsf1.com/articles/b76c8aab-3d30-4c88-b7fd-c7328a04d358/luke-browning-2027"
+        },
+        {
+          "headline": "Matteo Berrettini desiste do Australian Open",
+          "summary": "O italiano ainda se recupera de uma lesão no cotovelo e ficará fora do torneio pelo segundo ano seguido. O Grand Slam será disputado de 17 a 31 de janeiro.",
+          "source": "Reuters, 18/12",
+          "url": "https://www.reuters.com/sports/tennis/italys-berrettini-withdraws-australian-open-2026-12-18/"
+        }
+      ]
+    },
+    {
+      "name": "Inteligência Artificial",
+      "stories": [
+        {
+          "headline": "Mistral libera prévias dos modelos 5 Nano e Flash",
+          "summary": "Os dois modelos desenvolvidos com a NVIDIA têm pesos disponíveis para download e acesso por API. São versões preliminares, com tamanhos e custos de execução diferentes.",
+          "source": "Mistral AI, 17/12",
+          "url": "https://mistral.ai/news/mistral-5/"
+        },
+        {
+          "headline": "Google lança modelo para busca local de dados biomédicos",
+          "summary": "O EmbeddingGemma for Biomedicine representa imagens médicas e textos clínicos em um formato comum para facilitar buscas e classificação. É uma ferramenta para desenvolver aplicações, não um sistema validado para diagnóstico clínico.",
+          "source": "Google DeepMind, 16/12",
+          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+        },
+        {
+          "headline": "Thinking Machines abre teste de IA multimodal em tempo real",
+          "summary": "O Inkling Interaction foi desenhado para acompanhar fala e imagem enquanto responde. A empresa disponibilizou uma prévia no ambiente de testes e abriu uma lista de espera para a API.",
+          "source": "Thinking Machines Lab, 17/12",
+          "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+        }
+      ]
+    }
+  ]
+}
