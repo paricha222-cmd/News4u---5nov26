@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-0700-diaria",
+  "title": "Edição diária",
+  "cutoff": "2026-12-22T07:00:00-03:00",
+  "timezone": "America/Sao_Paulo",
+  "sections": [
+    {
+      "name": "Economia",
+      "stories": [
+        {
+          "headline": "Adiamento da reforma tributária segue valendo e vai ao plenário físico do STF",
+          "summary": "Em 21/12, Dias Toffoli homologou o acordo que adia para 1º de março de 2027 a cobrança de CBS, IBS e Imposto Seletivo. Flávio Dino transferiu o julgamento ao plenário físico, ainda sem data. O destaque não suspendeu a decisão de Toffoli.",
+          "source": "Agência Brasil, 21/12",
+          "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico"
+        },
+        {
+          "headline": "Focus eleva projeção de inflação e reduz as de PIB e Selic para 2027",
+          "summary": "Na mediana das expectativas do mercado, o IPCA de 2027 passou de 5,32% para 5,38%. A previsão de crescimento do PIB recuou de 0,70% para 0,60%, e a da Selic no fim do ano, de 13% para 12,75%.",
+          "source": "Agência Brasil, 21/12",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros"
+        },
+        {
+          "headline": "Balança comercial tem superávit de US$ 1,9 bilhão na terceira semana de dezembro",
+          "summary": "As exportações somaram US$ 7,2 bilhões na semana, ante US$ 5,3 bilhões em importações. O saldo acumulado no ano chegou a US$ 82,6 bilhões.",
+          "source": "Secex/MDIC, 21/12",
+          "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/2026/dezembro/brasil-registra-superavit-de-us-1-9-bilhao-na-terceira-semana-de-dezembro"
+        },
+        {
+          "headline": "Ibovespa sobe 1,41% e dólar fecha a R$ 5,656",
+          "summary": "O principal índice da B3 encerrou o pregão aos 167.388 pontos. O dólar comercial caiu 0,05%, em sessão de liquidez reduzida às vésperas do Natal.",
+          "source": "Metrópoles, 21/12",
+          "url": "https://www.metropoles.com/brasil/cotacao-do-dolar-na-segunda"
+        }
+      ]
+    },
+    {
+      "name": "Previdência",
+      "stories": [
+        {
+          "headline": "COMPREV: prazo de análise de 360 dias permanece em 2027",
+          "summary": "A Portaria MPS nº 1.745, de 17/12, mantém esse prazo para os regimes de origem examinarem requerimentos de compensação previdenciária a partir de 2027. A medida foi deliberada pelo CNRPPS em 30/11.",
+          "source": "Ministério da Previdência Social, 21/12",
+          "url": "https://www.gov.br/previdencia/pt-br/assuntos/rpps/destaques/publicada-portaria-mps-no-1-745-que-mantem-em-360-dias-o-prazo-para-analise-dos-requerimentos-de-compensacao-previdenciaria-a-partir-de-2027"
+        },
+        {
+          "headline": "FUNCEF recebe até 23/12 pedidos de aporte extra do Novo Plano e do REB",
+          "summary": "A fundação informa que esse aporte voluntário não tem contrapartida da patrocinadora. A data é para solicitar o aporte; o comunicado não fixa o vencimento do boleto.",
+          "source": "FUNCEF, 17/12",
+          "url": "https://www.funcef.com.br/noticias/participantes-tem-ate-23-de-dezembro-para-fazer-aporte-extra-e-aproveitar-o-beneficio-fiscal-no-ir/"
+        },
+        {
+          "headline": "INSS começa hoje o pagamento de dezembro",
+          "summary": "Quem recebe até um salário mínimo tem depósitos de 22/12 a 08/01, conforme o final do benefício. Para valores superiores ao mínimo, os pagamentos começam em 04/01 e terminam em 08/01.",
+          "source": "INSS, 21/12",
+          "url": "https://www.gov.br/inss/pt-br/noticias/comeca-nesta-terca-22-o-pagamento-de-beneficios-referentes-ao-mes-de-dezembro"
+        },
+        {
+          "headline": "Ministério divulga balanço dos requerimentos do INSS",
+          "summary": "Em nota, o MPS informa 1,18 milhão de pedidos em análise em 13/12, após 550 mil novas solicitações e 578 mil conclusões nos primeiros 13 dias do mês. Segundo a pasta, o tempo médio de decisão caiu a 21 dias em dezembro, excluída a espera por documentos do cidadão.",
+          "source": "MPS, 21/12",
+          "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/nota-de-esclarecimento-2013-e-falsa-a-informacao-de-que-o-inss-voltou-a-ter-fila"
+        }
+      ]
+    },
+    {
+      "name": "Esportes",
+      "stories": [
+        {
+          "headline": "Alysson marca duas vezes e Aston Villa vence o Chelsea",
+          "summary": "O brasileiro marcou os dois gols no primeiro tempo da vitória por 2 a 0 em Stamford Bridge. Mesmo com a expulsão de João Gomes na etapa final, o Villa chegou a 12 jogos de invencibilidade na Premier League.",
+          "source": "Aston Villa, 21/12",
+          "url": "https://www.avfc.co.uk/news/2026/december/21/report-chelsea-0-2-aston-villa/"
+        },
+        {
+          "headline": "Porto vence Famalicão por 4 a 3 e mantém a liderança",
+          "summary": "Samu marcou duas vezes e Pablo Rosario fez o gol decisivo fora de casa, pela 15ª rodada. O Porto chegou a 43 pontos, três à frente do Benfica no Campeonato Português.",
+          "source": "RTP, 21/12",
+          "url": "https://www.rtp.pt/noticias/desporto/chuva-de-golos-na-vitoria-pela-margem-minima-do-fc-porto-em-famalicao_e1787148"
+        },
+        {
+          "headline": "Aston Martin contrata David George para integrar motor da Honda",
+          "summary": "O engenheiro assume em janeiro a direção técnica de integração e desempenho da unidade de potência, sob Enrico Cardile. Andy Cowell deixa a equipe no fim de dezembro.",
+          "source": "Aston Martin F1, 21/12",
+          "url": "https://www.astonmartinf1.com/en-GB/news/announcement/david-george-appointed-technical-director-power-unit-integration-and-performance"
+        },
+        {
+          "headline": "Estados Unidos vão sediar fase final da Billie Jean King Cup",
+          "summary": "O acordo plurianual começa em 2027. A etapa com oito seleções está prevista para a semana de 20 de setembro, em cidade ainda não anunciada. As anfitriãs têm vaga automática.",
+          "source": "Associated Press / ABC News, 21/12",
+          "url": "https://abcnews.com/Sports/wireStory/us-picked-host-billie-jean-king-cup-final-139090137"
+        }
+      ]
+    },
+    {
+      "name": "Inteligência Artificial",
+      "stories": [
+        {
+          "headline": "Anthropic lança Claude Opus 5.6 e Sonnet 5.6",
+          "summary": "A desenvolvedora relata avanços em visão e uso de interfaces em testes próprios. Segundo sua tabela de preços, o Sonnet custa metade por token na API em relação ao Opus.",
+          "source": "Anthropic, 21/12",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "headline": "Sheba e NVIDIA planejam centro de pesquisa em saúde digital",
+          "summary": "A Autoridade de Inovação de Israel anunciou investimento de cerca de 69 milhões de shekels em infraestrutura em Sderot. O projeto prevê acompanhar cerca de 10 mil participantes e combinar dados de saúde e ambiente para desenvolver e validar modelos. É um plano de pesquisa, não evidência de eficácia clínica.",
+          "source": "Israel Innovation Authority, 20/12",
+          "url": "https://innovationisrael.org.il/en/press_release/tkuma-infrastucture/"
+        },
+        {
+          "headline": "Físicos testam GPT-Ada em dois estudos teóricos",
+          "summary": "A OpenAI apresentou dois preprints em que físicos utilizaram o modelo para desenvolver uma descrição mais simples da expansão acelerada do universo e explorar simulações de partículas. São resultados preliminares, não confirmação experimental.",
+          "source": "OpenAI, 21/12",
+          "url": "https://openai.com/index/gpt-ada-physics/"
+        }
+      ]
+    }
+  ]
+}
