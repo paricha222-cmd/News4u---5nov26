@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-0700-diaria",
+  "title": "Edição diária",
+  "cutoff": "2026-12-23T07:00:00-03:00",
+  "timezone": "America/Sao_Paulo",
+  "sections": [
+    {
+      "name": "Economia",
+      "stories": [
+        {
+          "headline": "Confiança do consumidor sobe no mês, mas encerra o ano em queda",
+          "summary": "O índice da FGV recuperou 0,5 ponto em dezembro, a 84, ainda 5,1 pontos abaixo de dezembro de 2025. A avaliação da situação financeira atual das famílias caiu pelo terceiro mês, para 67,7 pontos.",
+          "source": "UOL, 22/12",
+          "url": "https://economia.uol.com.br/noticias/redacao/2026/12/22/confianca-do-consumidor-dezembro-2026.ghtm"
+        },
+        {
+          "headline": "Distrito Federal propõe estatal para reestruturar o BRB",
+          "summary": "Projeto enviado à Câmara Legislativa prevê transferir obrigações, precatórios e ativos adquiridos do Banco Master para empresa temporária e autorizar empréstimo de R$ 3 bilhões da Caixa para a liquidez do BRB. É uma proposta, não uma operação concluída.",
+          "source": "Radioagência Nacional, 22/12",
+          "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-12/gdf-encaminha-projeto-que-cria-empresa-para-gerir-obrigacoes-do-brb"
+        },
+        {
+          "headline": "Conselho autoriza instalação de empreendimentos com R$ 202,2 bilhões previstos",
+          "summary": "O MDIC anunciou autorizações de projetos de exportação nos setores de tecnologia digital, combustíveis sustentáveis e siderurgia verde no Ceará e Maranhão, além de um projeto de amônia renovável de R$ 5,5 bilhões em Pecém. São investimentos previstos, não realizados.",
+          "source": "MDIC, 22/12",
+          "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/2026/dezembro/czpe-aprova-projeto-de-r-5-5-bi-em-hidrogenio-verde-e-autoriza-instalacao-de-empreendimentos-que-somam-r-202-bi"
+        },
+        {
+          "headline": "Ibovespa cai 0,86% e dólar fecha em R$ 5,655",
+          "summary": "O índice terminou o pregão de terça-feira em 165.944,87 pontos, com Vale e bancos pressionando a bolsa. O dólar recuou 0,02%. O IPCA-15 está previsto para as 9h desta quarta, após o fechamento desta edição.",
+          "source": "UOL, 22/12",
+          "url": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/22/fechamento-dolar-e-bolsa-22-de-dezembro-de-2026.ghtm"
+        }
+      ]
+    },
+    {
+      "name": "Previdência",
+      "stories": [
+        {
+          "headline": "RPPS têm nova referência para taxa de juros parâmetro atuarial",
+          "summary": "Segundo cobertura técnica da Portaria MPS nº 1.728, publicada em 21/12, o parâmetro será o ponto da ETTJ da Previc mais próximo da duração do passivo. O efeito concreto depende da taxa adotada; o texto original do DOU não abriu nesta consulta.",
+          "source": "Assistants Consulting, 22/12",
+          "url": "https://assistants.com.br/rpps-adotam-taxa-de-juros-parametro-da-previc/"
+        },
+        {
+          "headline": "FUNCEF recupera R$ 147 milhões do FIP BEP",
+          "summary": "A fundação informou que recebeu em 21/12 aproximadamente 65% dos R$ 225,3 milhões de aportes nominais, por acordo após arbitragem. A recuperação não é integral e valores adicionais dependem da liquidação.",
+          "source": "FUNCEF, 22/12",
+          "url": "https://www.funcef.com.br/noticias/funcef-recupera-r-147-milhoes-e-reduz-perdas-em-investimento-no-fip-bep/"
+        },
+        {
+          "headline": "Dia Nacional da Previdência Complementar aguarda sanção",
+          "summary": "O PL 3.346/2025, remetido à sanção em 18/12, propõe o dia 16 de abril para conscientização sobre planejamento financeiro de longo prazo e valorização do setor. Ainda não é lei.",
+          "source": "Câmara dos Deputados, tramitação de 18/12; Rádio Senado, 22/12",
+          "url": "https://www.camara.leg.br/proposicoesWeb/prop_imp?idProposicao=2534618&ord=1&tp=reduzida"
+        },
+        {
+          "headline": "MPS lança campanha de educação previdenciária",
+          "summary": "A campanha 'Aí eu vi vantagem' dirige-se especialmente a jovens e trabalhadores informais, com materiais digitais sobre contribuição, salário-maternidade e benefício por incapacidade temporária. Busca ampliar o conhecimento sobre proteção previdenciária além da aposentadoria.",
+          "source": "Ministério da Previdência Social, 22/12",
+          "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/campanha-ai-eu-vi-vantagem-mostra-que-a-protecao-da-previdencia-social-vai-alem-da-aposentadoria"
+        }
+      ]
+    },
+    {
+      "name": "Esportes",
+      "stories": [
+        {
+          "headline": "FPF divulga horários da abertura do Paulistão de 2027",
+          "summary": "Corinthians recebe o Novorizontino em 9/1 às 16h, e Palmeiras visita o Capivariano às 20h30. Santos e São Paulo estreiam em casa no dia 10.",
+          "source": "Federação Paulista de Futebol, 22/12",
+          "url": "https://futebolpaulista.com.br/Noticias/Detalhe.aspx?Noticia=33728"
+        },
+        {
+          "headline": "Lazio conquista a Supercopa da Itália",
+          "summary": "No San Siro, a equipe de Gennaro Gattuso venceu a Inter de Milão por 2 a 1, com dois gols de Gustav Isaksen, e conquistou seu sexto título da competição. Djed Spence descontou.",
+          "source": "ge, 22/12",
+          "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/22/lazio-vence-a-inter-de-milao-e-conquista-a-supercopa-da-italia-pela-sexta-vez.ghtml"
+        },
+        {
+          "headline": "Fórmula 1 fecha 2026 com recorde de público",
+          "summary": "A categoria divulgou 7,2 milhões de presenças nos GPs, alta de 6% apesar de uma corrida a menos. Segundo a F1, a audiência do fim de semana do GP de São Paulo no Brasil chegou a 41 milhões.",
+          "source": "Formula 1, 21/12",
+          "url": "https://corp.formula1.com/formula-1-celebrates-record-breaking-2026-season-as-global-fan-demand-and-commercial-growth-reach-newheights/"
+        },
+        {
+          "headline": "Australian Open anuncia nomes de peso no qualificatório",
+          "summary": "Grigor Dimitrov e Jack Draper, além das campeãs de Grand Slam Sloane Stephens e Sofia Kenin, constam na lista do quali de 11 a 14/1. A inscrição não garante vaga na chave principal.",
+          "source": "Australian Open, 22/12",
+          "url": "https://ausopen.com/articles/news/dimitrov-draper-stephens-kenin-among-big-names-set-ao-2027-qualifying"
+        }
+      ]
+    },
+    {
+      "name": "Inteligência Artificial",
+      "stories": [
+        {
+          "headline": "Moonshot anuncia Kimi K3.2 Flash, focado em velocidade e custo",
+          "summary": "O modelo aceita imagens e vídeos e tem janela de contexto de até um milhão de tokens. O lançamento gradual foi anunciado para os produtos Kimi; API e pesos abertos estão previstos para as próximas semanas. A própria empresa informa que o K3.1 Pro é superior em tarefas exigentes.",
+          "source": "Moonshot AI, 22/12",
+          "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+        },
+        {
+          "headline": "Estudo identifica lacunas para incorporar IA à rotina hospitalar",
+          "summary": "Uma perspectiva científica analisou 25 estudos de implantação clínica; apenas um relatou monitoramento da degradação do modelo e nenhum descreveu cobertura implantada de custos recorrentes. Os autores propõem um modelo orientativo de governança, não uma diretriz clínica validada.",
+          "source": "npj Digital Medicine, 22/12",
+          "url": "https://www.nature.com/articles/s41746-026-03733-9"
+        },
+        {
+          "headline": "Google usa IA para identificar tendências de consumo com proteção de privacidade",
+          "summary": "O Google Research descreveu sistema implantado no Merchant Center que reúne intenções de compra em categorias. Segundo os autores, técnicas de ruído estatístico e supressão de termos raros buscam preservar a privacidade individual nas tendências agregadas.",
+          "source": "Google Research, 22/12",
+          "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/"
+        }
+      ]
+    }
+  ]
+}
