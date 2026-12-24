@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "id": "2026-12-23-0700-diaria",
+  "id": "2026-12-24-0700-diaria",
   "title": "Edição diária",
-  "cutoff": "2026-12-23T07:00:00-03:00",
+  "cutoff": "2026-12-24T07:00:00-03:00",
   "timezone": "America/Sao_Paulo",
-  "source_path": "edicoes/2026-12-23-0700-diaria.json",
-  "html_path": "arquivo/news4u-2026-12-23-0700-diaria.html",
-  "markdown_path": "arquivo/news4u-2026-12-23-0700-diaria.md",
-  "content_sha256": "c026aa83263389ccb6f03e5e6015ef10b6f5cb3c9ba2e3ed3fe04bb8e912815b",
-  "html_sha256": "e62b982c6d08d9e65d2ecbee840d533454f032741fc13d66ed6299091a5f7902",
-  "markdown_sha256": "737dba50a4d44d2489b7b411d6ac3dfd72b5a550db957590e227ca146eefba06"
+  "source_path": "edicoes/2026-12-24-0700-diaria.json",
+  "html_path": "arquivo/news4u-2026-12-24-0700-diaria.html",
+  "markdown_path": "arquivo/news4u-2026-12-24-0700-diaria.md",
+  "content_sha256": "8697e720b5751fea410aca113412f738b5ffdec1f25bdcf7a4d4ff2a4700644f",
+  "html_sha256": "2d54d4d0935ea1b74c3f7bf1c2986ce1cec2939c08ddf3e56bf09129936d0de0",
+  "markdown_sha256": "cb3102cfe9583990324afd686da6ae284d9ba748ea43aec9787f74bd680ba852"
 }
