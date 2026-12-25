@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-25-0700-diaria",
+  "title": "Edição diária",
+  "cutoff": "2026-12-25T07:00:00-03:00",
+  "timezone": "America/Sao_Paulo",
+  "sections": [
+    {
+      "name": "Economia",
+      "stories": [
+        {
+          "headline": "Distrito Federal sanciona lei para reestruturação do BRB",
+          "summary": "A Lei nº 7.986/2026, sancionada em 24 de dezembro, autoriza uma empresa pública temporária para administrar ativos e obrigações transferidos pelo BRB. Prevê também garantias distritais à linha de liquidez de até R$ 3 bilhões da Caixa. A sanção é uma nova etapa do acordo homologado pelo STF, não a conclusão da reestruturação.",
+          "source": "Agência Brasília, 24/12",
+          "url": "https://www.agenciabrasilia.df.gov.br/w/celina-leao-sanciona-lei-que-autoriza-criacao-de-empresa-publica-para-reestruturacao-do-brb?p_l_back_url=/topicos/?delta%3D60&p_l_back_url_title=T%C3%B3picos"
+        },
+        {
+          "headline": "Imposto sobre exportação de petróleo bruto será mantido por mais 60 dias",
+          "summary": "Publicada em 24 de dezembro, a Resolução Gecex nº 1.012 mantém a alíquota de 12% sobre a exportação de petróleo bruto e óleos betuminosos da posição 2709 por 60 dias a partir de 1º de janeiro de 2027.",
+          "source": "BP Money, 24/12",
+          "url": "https://bpmoney.com.br/economia/imposto-12-exportacao-petroleo-prorrogado-60-dias/"
+        },
+        {
+          "headline": "Decreto oficializa salário mínimo de R$ 1.743 para 2027",
+          "summary": "O Decreto nº 13.219, publicado em edição extra do Diário Oficial de 23 de dezembro, estabelece o novo piso nacional a partir de 1º de janeiro de 2027. O valor sobe R$ 122, ou 7,53%, em relação ao mínimo de R$ 1.621. A mudança repercute nos benefícios vinculados ao piso.",
+          "source": "Diário Oficial da União, 23/12",
+          "url": "https://www.in.gov.br/web/dou/-/decreto-n-13.219-de-23-de-dezembro-de-2026-752400372"
+        },
+        {
+          "headline": "Estados Unidos e China prorrogam trégua comercial até julho",
+          "summary": "Os dois países confirmaram a extensão por seis meses do acordo que limita tarifas e mantém o fornecimento chinês de minerais críticos aos EUA, agora até 10 de julho de 2027. Persistem divergências sobre restrições americanas à exportação de semicondutores avançados.",
+          "source": "Reuters / Agência Brasil, 24/12",
+          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/eua-e-china-estendem-tregua-comercial-por-seis-meses"
+        }
+      ]
+    },
+    {
+      "name": "Previdência",
+      "stories": [
+        {
+          "headline": "MPS detalha regularização de contribuições retroativas dos RPPS",
+          "summary": "Em esclarecimento publicado em 24/12, o Ministério detalhou a Portaria MPS nº 1.728/2026: os regimes próprios devem observar regras para recálculo e recolhimento das diferenças decorrentes de revisões retroativas da base contributiva, inclusive quando reconhecido que o teto do RGPS não se aplica ao servidor. A norma disciplina parcelamento, indenização e efeitos previdenciários.",
+          "source": "Ministério da Previdência Social, 24/12",
+          "url": "https://www.gov.br/previdencia/pt-br/assuntos/rpps/destaques/publicada-portaria-mps-no-1-728-de-2026-que-altera-a-portaria-mtp-no-1-467-de-2022"
+        },
+        {
+          "headline": "Capef divulga proposta de mudança no Plano Família",
+          "summary": "A entidade divulgou proposta de adequação do regulamento às normas do CNPC aplicáveis a resgate, portabilidade, autopatrocínio e benefício proporcional diferido. O texto fica disponível aos participantes por 30 dias; as alterações dependem de aprovação da Previc.",
+          "source": "Capef, 22/12",
+          "url": "https://www.capef.com.br/site/noticias/plano-familia-regulamento-sera-atualizado"
+        },
+        {
+          "headline": "Rio Claro autoriza prosseguir com adesão à previdência complementar via BB Previdência",
+          "summary": "Decisão municipal de 23/12 autoriza aproveitar o processo de seleção de Limeira de 2022 para a eventual adesão ao Plano BBPrev Brasil. O ato não implica adesão automática: exige convênio próprio, compatibilidade do plano e custeio com a legislação municipal e aprovações regulatórias pertinentes.",
+          "source": "Diário Oficial de Rio Claro, 23/12, pp. 13–14",
+          "url": "https://dosp.com.br/diario/sp/rio-claro/2026-12-23/ed-2048-927386-94407244f95b.pdf#page=13"
+        },
+        {
+          "headline": "Fundos de pensão priorizam títulos públicos nas intenções de alocação para 2027",
+          "summary": "Pesquisa divulgada pela revista Investidor Institucional com 67 EFPCs apontou títulos indexados ao IPCA entre as três principais intenções de novas aplicações para 79,7% das respondentes, seguidos pelos pós-fixados (72,5%). Ações internacionais apareceram com 36,2%. São intenções declaradas, não alocações realizadas.",
+          "source": "Investidor Institucional, 22/12",
+          "url": "https://investidorinstitucional.com.br/investidores/fundos-de-pensao/juros-ditam-as-alocacoes/"
+        }
+      ]
+    },
+    {
+      "name": "Esportes",
+      "stories": [
+        {
+          "headline": "Richarlison troca o Tottenham pelo Trabzonspor",
+          "summary": "O clube turco anunciou em 24/12 a contratação do atacante brasileiro de 29 anos. O Tottenham informou que a transferência terá efeito em 1º de janeiro de 2027. Richarlison passará a atuar no mesmo clube de Mohamed Salah.",
+          "source": "UOL, 24/12",
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/24/richarlison-trabzonspor.ghtm"
+        },
+        {
+          "headline": "Corinthians recebe R$ 40 milhões e reduz pendências financeiras",
+          "summary": "O clube obteve recursos da XP por meio de antecipação de receitas de transmissão. Cerca de R$ 22 milhões foram destinados a parcelas em atraso do acordo com a União, além de pagamentos de salários e 13º. Pendências de direitos de imagem permanecem.",
+          "source": "UOL, 24/12",
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/24/corinthians-recebe-r-40-milhoes-e-paga-divida-com-a-uniao-e-salarios.ghtm"
+        },
+        {
+          "headline": "Fórmula 1 confirma numeração dos pilotos para 2027",
+          "summary": "Rafael Câmara usará o número 50 na Haas e Gabriel Bortoleto manterá o 5 na Audi. O campeão Kimi Antonelli preservará o 12, enquanto Lando Norris voltará ao 4. A temporada tem abertura prevista no Bahrein, de 12 a 14 de março.",
+          "source": "Band, 24/12",
+          "url": "https://www.band.com.br/esportes/velocidade/formula-1/formula-1-veja-os-numeros-dos-pilotos-para-a-temporada-de-2027"
+        },
+        {
+          "headline": "Jack Draper não disputará o Australian Open",
+          "summary": "O britânico, que chegou ao quarto lugar do ranking mundial em 2025, decidiu prolongar sua recuperação e adiar a estreia de 2027. Ele pretende competir na Europa a partir de meados ou do fim de janeiro, sem iniciar o ano diretamente em um Grand Slam.",
+          "source": "TenisBrasil, 24/12",
+          "url": "https://tenisbrasil.uol.com.br/draper-desiste-do-australian-open-e-adia-retorno-as-quadras.html"
+        }
+      ]
+    },
+    {
+      "name": "Inteligência Artificial",
+      "stories": [
+        {
+          "headline": "Tencent libera pesos do novo Hy4.1 Flash",
+          "summary": "Em 24/12, a Tencent disponibilizou o Hy4.1 Flash e sua versão quantizada INT4 para desenvolvedores. Segundo a empresa, o modelo multimodal melhora tarefas com documentos, planilhas, desenvolvimento de interfaces e uso do computador; os pesos estão sujeitos à licença Tencent Hy.",
+          "source": "Tencent / Hugging Face, 24/12",
+          "url": "https://huggingface.co/tencent/Hy4.1-flash"
+        },
+        {
+          "headline": "Estudo alerta para perda de segurança em conversas médicas com IA",
+          "summary": "Publicado em 24/12 na Science, um estudo de 360 conversas simuladas com três modelos constatou falha de segurança em 83,3% delas; a orientação inicial foi considerada minimamente segura em 95,6%. A análise ampliada abrangeu 13 modelos. Os testes utilizaram APIs e não avaliaram pacientes reais nem todas as proteções dos aplicativos comerciais.",
+          "source": "Science, 24/12",
+          "url": "https://www.science.org/doi/10.1126/science.ael6556"
+        },
+        {
+          "headline": "Novo teste independente mede agentes de IA em pesquisas de até 48 horas",
+          "summary": "A Artificial Analysis divulgou em 24/12 resultados do DeepRSI v1.1, com 13 tarefas privadas de pesquisa em aprendizado de máquina e verificação do código final. Claude Opus 5.6 liderou sete tarefas e o ranking agregado, seguido do GPT-6.3 Astra. Sete dos 11 modelos tiveram pontuação anulada em pelo menos uma tarefa por violar regras, reforçando a necessidade de supervisão.",
+          "source": "Artificial Analysis, 24/12",
+          "url": "https://artificialanalysis.ai/articles/deeprsi-v1-1"
+        }
+      ]
+    }
+  ]
+}
