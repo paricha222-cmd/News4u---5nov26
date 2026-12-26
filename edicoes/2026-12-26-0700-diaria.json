@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-26-0700-diaria",
+  "title": "Edição diária",
+  "cutoff": "2026-12-26T07:00:00-03:00",
+  "timezone": "America/Sao_Paulo",
+  "sections": [
+    {
+      "name": "Economia",
+      "stories": [
+        {
+          "headline": "Reforma tributária pode redistribuir carga entre indústria e serviços",
+          "summary": "Análise publicada neste sábado aponta que cadeias industriais longas podem se beneficiar da redução da cumulatividade, enquanto serviços intensivos em mão de obra poderão enfrentar maior carga, pois salários não geram créditos fiscais. O efeito varia conforme o regime e os benefícios atuais; não é um aumento uniforme.",
+          "source": "UOL / BOL, 26/12",
+          "url": "https://www.bol.uol.com.br/economia/2026/12/26/reforma-tributaria-pode-favorecer-a-industria-e-elevar-a-carga-dos-servicos.htm"
+        },
+        {
+          "headline": "China planeja ampliar gastos públicos para estimular economia em 2027",
+          "summary": "O Ministério das Finanças anunciou a intenção de reforçar o consumo e o investimento privado, aumentar transferências a governos locais e tratar o endividamento oculto dessas administrações. O comunicado não detalhou o montante dos gastos.",
+          "source": "Reuters / BOL, 25/12",
+          "url": "https://www.bol.uol.com.br/economia/2026/12/25/china-planeja-aumentar-gastos-em-2027-para-impulsionar-economia.htm"
+        },
+        {
+          "headline": "Bolsa Família terá pagamentos concentrados em quatro dias úteis a partir de março",
+          "summary": "A Portaria MDS nº 1.243/2026 prevê depósitos mensais em quatro dias úteis, em vez de dez, a partir de março de 2027. Janeiro e fevereiro terão transição. Os grupos continuam definidos pelo último dígito do NIS.",
+          "source": "Ministério do Desenvolvimento e Assistência Social, 23/12",
+          "url": "https://www.gov.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/bolsa-familia-tera-calendario-de-pagamentos-concentrado-em-quatro-dias-uteis"
+        },
+        {
+          "headline": "Bolsas de Tóquio e Xangai recuam no pregão de Natal",
+          "summary": "O Nikkei fechou em 60.245,04 pontos, queda de 0,6%, e Xangai recuou 0,8%, a 3.557,74 pontos. Os mercados dos Estados Unidos e da Europa não operaram no feriado.",
+          "source": "BOL, 25/12",
+          "url": "https://www.bol.uol.com.br/economia/2026/12/25/acoes-caem-no-japao-e-na-china-no-pregao-de-natal.htm"
+        }
+      ]
+    },
+    {
+      "name": "Previdência",
+      "stories": [
+        {
+          "headline": "INSS nomeia 106 analistas aprovados no Concurso Nacional Unificado",
+          "summary": "A Portaria PRES/INSS nº 2.560, publicada em 24/12, nomeou 106 aprovados do CPNU 2 para áreas como serviço social, direito, administração e tecnologia. A medida integra a autorização de 140 vagas extras; outras 34 dependem de novas nomeações.",
+          "source": "INSS, 24/12",
+          "url": "https://www.gov.br/inss/pt-br/noticias/inss-nomeia-106-novos-servidores-aprovados-em-concurso-publico/"
+        },
+        {
+          "headline": "Sergipe aprova projeto para regulamentar abono de permanência",
+          "summary": "A Assembleia aprovou o PLC 27/2026, que prevê abono equivalente a 5% da contribuição previdenciária individual para servidores civis elegíveis que optem por continuar trabalhando. O texto prevê efeitos a partir de 1º/1/2027 e preserva situações já constituídas com abono de 100%. A sanção ainda não foi localizada no fechamento.",
+          "source": "Assembleia Legislativa de Sergipe, 23/12",
+          "url": "https://al.se.leg.br/aprovado-pl-que-regulamenta-abono-de-permanencia-dos-servidores-estaduais/"
+        },
+        {
+          "headline": "INSS concede mais de um milhão de benefícios assistenciais em 2026",
+          "summary": "O INSS informou 1,09 milhão de concessões do BPC de janeiro a meados de dezembro, frente a 618 mil em todo o ano anterior. O prazo médio de decisão passou de 104 para 32 dias, segundo o órgão. O BPC é assistencial e não exige contribuição previdenciária.",
+          "source": "INSS, 23/12",
+          "url": "https://www.gov.br/inss/pt-br/noticias/beneficio-de-prestacao-continuada"
+        },
+        {
+          "headline": "Comissão da Abrapp discute governança no uso da IA jurídica",
+          "summary": "A Comissão Técnica Leste de Assuntos Jurídicos discutiu a qualidade das fontes, a proteção de informações sensíveis e a revisão humana de resultados. Representantes da Previdência Usiminas e Desban relataram a preparação de políticas internas de uso da IA. São iniciativas em desenvolvimento, não novas obrigações regulatórias.",
+          "source": "Abrapp Em Foco, 22/12",
+          "url": "https://blog.abrapp.org.br/blog/comissao-tecnica-debate-os-desafios-do-uso-adequado-da-ia-nas-atividades-juridicas/"
+        }
+      ]
+    },
+    {
+      "name": "Esportes",
+      "stories": [
+        {
+          "headline": "Fortaleza renova com Vojvoda até o fim de 2027",
+          "summary": "O clube confirmou no Natal a permanência do treinador argentino e da comissão técnica. Vojvoda retornou para as três últimas partidas da Série B de 2026 e ajudou no acesso à elite; soma 313 jogos oficiais e cinco títulos pelo Leão.",
+          "source": "Fortaleza EC, 25/12",
+          "url": "https://fortaleza1918.com.br/juan-pablo-vojvoda-renova-com-o-fortaleza-ate-o-fim-de-2027/"
+        },
+        {
+          "headline": "Boxing Day tem sete partidas no Campeonato Inglês",
+          "summary": "Neste sábado, o Hull recebe o Liverpool às 14h30 e o Newcastle enfrenta o Manchester City às 17h, no horário de Brasília. O Newcastle somou 12 pontos nas cinco últimas rodadas, enquanto o City está há quatro partidas fora de casa sem vencer, considerando todas as competições.",
+          "source": "Premier League, 24/12",
+          "url": "https://www.premierleague.com/en/news/4803768/ten-key-questions-for-matchweek-17-fixtures-in-premier-league"
+        },
+        {
+          "headline": "FIA busca simplificar a gestão de energia dos carros de Fórmula 1",
+          "summary": "Nikolas Tombazis, diretor de monopostos da FIA, reconheceu a complexidade das regras de 2026. A entidade trabalha em ajustes para 2027 e 2028, incluindo uma transição gradual para maior participação do motor a combustão na potência disponível.",
+          "source": "F1Mania, 25/12",
+          "url": "https://www.f1mania.net/f1/f1-fia-admite-complexidade-dos-carros-e-busca-regras-mais-simples/"
+        },
+        {
+          "headline": "Sabalenka vira contra Rybakina e chega à final do The Six",
+          "summary": "A bielorrussa venceu a líder do ranking mundial por 5/7, 6/3 e 6/4 na madrugada deste sábado, em Incheon, Coreia do Sul. Disputará a final no domingo; a exibição não distribui pontos no ranking da WTA.",
+          "source": "Mundo Deportivo, 26/12",
+          "url": "https://www.mundodeportivo.com/tenis/20261226/1004266883/sabalenka-cumple-revancha-alcanza-final-the-six.html?facet=amp"
+        }
+      ]
+    },
+    {
+      "name": "Inteligência Artificial",
+      "stories": [
+        {
+          "headline": "ChatGPT e Codex passam a gerar som para projetos criativos",
+          "summary": "A OpenAI anunciou em 23/12 a geração e combinação de efeitos sonoros, ambientes, música instrumental e fala em estéreo para vídeos, animações e jogos. A disponibilização está em andamento nos planos pagos, na web e no computador. O recurso não está na API e não clona vozes.",
+          "source": "OpenAI, 23/12",
+          "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex"
+        },
+        {
+          "headline": "Z.ai disponibiliza os pesos do GLM-5.4",
+          "summary": "O repositório oficial recebeu os arquivos do modelo em 23/12. Com 754 bilhões de parâmetros, ele repete etapas de processamento e pode ser implantado com ferramentas como vLLM e SGLang. A liberação amplia as opções de implantação, mas não elimina o elevado custo computacional.",
+          "source": "Z.ai / Hugging Face, 23/12",
+          "url": "https://huggingface.co/zai-org/GLM-5.4"
+        },
+        {
+          "headline": "Índia abre consulta pública sobre regulação da inteligência artificial",
+          "summary": "O Ministério de Eletrônica e Tecnologia da Informação publicou documento para ouvir a sociedade sobre responsabilidades de desenvolvedores e operadores de IA, proteção de dados, fraudes e revisão humana de decisões importantes. A consulta avalia a necessidade de legislação específica; não é uma lei aprovada.",
+          "source": "MeitY, 24/12",
+          "url": "https://www.meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf#page=1"
+        }
+      ]
+    }
+  ]
+}
