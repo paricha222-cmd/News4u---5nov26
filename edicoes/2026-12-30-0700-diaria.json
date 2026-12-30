@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-0700-diaria",
+  "title": "Edição diária",
+  "cutoff": "2026-12-30T07:00:00-03:00",
+  "timezone": "America/Sao_Paulo",
+  "sections": [
+    {
+      "name": "Economia",
+      "stories": [
+        {
+          "headline": "Desocupação recua a 5%, menor taxa da série histórica",
+          "summary": "A PNAD Contínua, divulgada em 29/12 pelo IBGE, apontou taxa de desemprego de 5,0% no trimestre encerrado em novembro, ante 5,3% no trimestre até agosto. A população ocupada chegou ao recorde de 103,8 milhões, e o rendimento médio real habitual alcançou R$ 3.843, alta de 2,8% em um ano.",
+          "source": "IBGE / Agência Gov, 29/12",
+          "url": "https://agenciagov.ebc.com.br/noticias/202612/ibge-desocupacao-cai-para-5-e-atinge-menor-taxa-da-serie-historica"
+        },
+        {
+          "headline": "IGP-M desacelera em dezembro e fecha 2026 em alta de 6,73%",
+          "summary": "A FGV informou em 29/12 que o IGP-M subiu 0,43% em dezembro, após 1,24% em novembro. O indicador reverteu a queda de 1,05% de 2025. No mês, os preços de matérias-primas brutas recuaram 0,94%, enquanto o índice de preços ao consumidor acelerou de 0,39% para 0,74%.",
+          "source": "FGV IBRE, 29/12",
+          "url": "https://portalibre.fgv.br/system/files/divulgacao/noticias/mat-complementar/2026-12/IGP-M_FGV_press_release_Dez26.pdf#page=1"
+        },
+        {
+          "headline": "Déficit primário do Governo Central diminui em novembro",
+          "summary": "O Tesouro Nacional divulgou em 29/12 déficit primário de R$ 9,1 bilhões em novembro, em valores correntes, contra R$ 20,1 bilhões no mesmo mês de 2025. Descontada a inflação, a receita líquida aumentou 10,5% na comparação anual, enquanto a despesa total avançou 3,2%.",
+          "source": "Tesouro Nacional, 29/12",
+          "url": "https://www.tesourotransparente.gov.br/publicacoes/boletim-resultado-do-tesouro-nacional-rtn/2026/11"
+        },
+        {
+          "headline": "Ibovespa avança 0,74% no penúltimo pregão do ano",
+          "summary": "Em 29/12, o Ibovespa terminou aos 168.224,93 pontos, com R$ 19,4 bilhões negociados. Petrobras (PETR4) subiu 1,15% e Banco do Brasil (BBAS3) avançou 2,54%, após a indicação de Rossano Maranhão para a presidência do banco. O dólar comercial ficou praticamente estável, a R$ 5,67, segundo a B3.",
+          "source": "B3 Bora Investir, 29/12",
+          "url": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-sobe-074-com-altas-de-petrobras-e-banco-do-brasil-dolar-cai-a-r-567/"
+        }
+      ]
+    },
+    {
+      "name": "Previdência",
+      "stories": [
+        {
+          "headline": "Lei institui 16 de abril como Dia Nacional da Previdência Complementar",
+          "summary": "A Lei nº 15.609, de 28/12, foi publicada no Diário Oficial da União em 29/12. A data anual busca conscientizar sobre o planejamento da aposentadoria, reconhecer a atuação das entidades fechadas e abertas e incentivar boas práticas de governança, transparência e sustentabilidade. A norma estabelece uma data comemorativa, sem impor campanhas ou treinamentos obrigatórios.",
+          "source": "Agência Senado, 29/12",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/29/dia-da-previdencia-complementar-sera-celebrado-em-16-de-abril"
+        },
+        {
+          "headline": "Previc reforça monitoramento do próprio Programa de Integridade",
+          "summary": "Em 29/12, a autarquia apresentou as mudanças da Portaria nº 1.018/2026, publicada em 21/12. O INTEGRAR passa a contar com um plano operacional anual, relatório de resultados até o último dia útil de março e capacitação contínua, incluindo treinamento anual da Diretoria Colegiada. As medidas são internas à Previc, não novas obrigações gerais para fundos de pensão.",
+          "source": "Previc, 29/12",
+          "url": "https://www.gov.br/previc/pt-br/noticias/previc-atualiza-programa-de-integridade-e-adota-criterios-de-estimulo-e-monitoramento-continuos"
+        },
+        {
+          "headline": "Piauí prepara censo previdenciário obrigatório para 2027",
+          "summary": "Em 29/12, o governo estadual informou os avanços na preparação do levantamento cadastral, previsto no Decreto nº 24.835/2026. O censo abrangerá servidores civis ativos e aposentados, militares ativos e inativos, pensionistas e dependentes. A iniciativa visa qualificar a base de dados para avaliações atuariais e aperfeiçoar a administração do RPPS; a execução está prevista para 2027.",
+          "source": "Governo do Piauí, 29/12",
+          "url": "https://www.pi.gov.br/piauiprev-avanca-no-planejamento-do-censo-previdenciario-2027-e-reforca-modernizacao-da-gestao-estadual/"
+        },
+        {
+          "headline": "Campina Grande antecipa parte da folha previdenciária de dezembro",
+          "summary": "O Ipsem informou em 29/12 que antecipou o pagamento de dezembro para 3.966 aposentadorias e pensões com valor líquido de até R$ 6.200, a fim de facilitar o acesso bancário antes da virada do ano. Os 878 benefícios restantes têm pagamento previsto para 30/12, segundo a Prefeitura de Campina Grande (PB).",
+          "source": "Prefeitura de Campina Grande, 29/12",
+          "url": "https://campinagrande.pb.gov.br/ipsem-antecipa-inicio-do-pagamento-da-folha-de-dezembro-e-quase-4-mil-aposentados-e-pensionistas-sao-contemplados-nesta-terca/"
+        }
+      ]
+    },
+    {
+      "name": "Esportes",
+      "stories": [
+        {
+          "headline": "Botafogo acerta contratação de atacante da Chapecoense",
+          "summary": "Segundo o ge, o Botafogo acertou a contratação de Túlio Eduardo, de 22 anos, por quatro temporadas, mediante multa rescisória de R$ 8 milhões. O atacante disputou 19 partidas em 2026, com três gols e uma assistência, e reforça o elenco para 2027.",
+          "source": "ge, 29/12",
+          "url": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/29/botafogo-acerta-a-contratacao-de-tulio-eduardo-atacante-da-chapecoense.ghtml"
+        },
+        {
+          "headline": "Benfica vira clássico contra o Sporting e encosta no Porto",
+          "summary": "O Benfica venceu o Sporting por 3 a 1 em Lisboa, pela 16ª rodada do Campeonato Português, após sair atrás no placar. Pavlidis, Prestianni e Lukebakio marcaram para a equipe da casa. O Benfica soma 43 pontos, três a menos que o líder Porto; o Sporting tem 33.",
+          "source": "RTP / Lusa, 29/12",
+          "url": "https://www.rtp.pt/noticias/desporto/benfica-vence-derbi-lisboeta_e1788402"
+        },
+        {
+          "headline": "Chefes de equipe elegem Verstappen o melhor piloto de 2026",
+          "summary": "Na enquete anual publicada pela Fórmula 1 em 29/12, Max Verstappen liderou a votação dos chefes de equipe pela sexta temporada consecutiva, apesar de ter terminado o Mundial como vice-campeão. Kimi Antonelli, campeão de 2026 com dez vitórias, ficou em segundo na consulta, seguido por Lando Norris. O resultado é uma avaliação dos dirigentes, não a classificação oficial do campeonato.",
+          "source": "Fórmula 1, 29/12",
+          "url": "https://www.formula1.com/pt-BR/latest/article/exclusive-the-f1-team-bosses-choose-their-top-10-drivers-of-2026.1qfFMIiQemefd1G7bFCR1h"
+        },
+        {
+          "headline": "Cinco brasileiros aparecem na lista do Challenger de Itajaí",
+          "summary": "O Challenger 75 previsto para a semana de 18 de janeiro, em Santa Catarina, tem cinco brasileiros na lista de entrada: Gustavo Heide, Matheus Pucinelli, Thiago Monteiro, Felipe Meligeni e Igor Marcondes. Heide, 136º do ranking, é o terceiro pré-classificado provisório. A presença de Heide, Pucinelli e Monteiro depende também de seus resultados na classificação do Australian Open.",
+          "source": "Tênis News, 29/12",
+          "url": "https://www.tenisnews.com.br/cinco-brasileiros-disputam-chave-forte-challenger-itajai/"
+        }
+      ]
+    },
+    {
+      "name": "Inteligência Artificial",
+      "stories": [
+        {
+          "headline": "OpenBMB libera código e pesos do MiniCPM-o 5.5",
+          "summary": "Em 29/12, a OpenBMB disponibilizou os pesos e guias de implementação do modelo multimodal MiniCPM-o 5.5 sob licença Apache 2.0, seis dias após liberar sua API. Com cerca de 35 bilhões de parâmetros no modelo principal e 3 bilhões ativos por token, ele processa áudio e vídeo em tempo real enquanto fala, raciocina e aciona ferramentas. As avaliações divulgadas são dos próprios desenvolvedores.",
+          "source": "OpenBMB / GitHub, 29/12",
+          "url": "https://github.com/OpenBMB/MiniCPM-o"
+        },
+        {
+          "headline": "Estudo aponta vulnerabilidade de IA na interpretação de imagens de AVC",
+          "summary": "Pré-publicação de 29/12 avaliou sete modelos de visão e linguagem usando imagens de ressonância de 120 pacientes com AVC isquêmico. Em exames com visualização parcial da lesão, acrescentar um contorno incorreto ao correto diminuiu as respostas que apontavam exclusivamente o hemisfério afetado em seis modelos, entre 41 e 86,9 pontos percentuais. O estudo retrospectivo ainda não passou por revisão por pares e não orienta a prática clínica.",
+          "source": "medRxiv, 29/12",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.12.28.26371611v1.full.pdf#page=1"
+        },
+        {
+          "headline": "Pesquisa propõe acelerar agentes de IA que operam computadores",
+          "summary": "Em pré-publicação de 29/12, pesquisadores apresentaram o EchoCUA, método que reaproveita respostas anteriores e reduz a espera pela atualização da interface. Nos testes OSWorld e MobileWorld, o tempo total das tarefas caiu entre 39,7% e 53,8% ante a abordagem de referência, preservando a taxa de sucesso. O ganho foi medido nesses experimentos, não em qualquer aplicação.",
+          "source": "arXiv, 29/12",
+          "url": "https://arxiv.org/abs/2612.47105"
+        }
+      ]
+    }
+  ]
+}
