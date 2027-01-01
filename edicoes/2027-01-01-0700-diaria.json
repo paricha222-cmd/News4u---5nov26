@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-0700-diaria",
+  "title": "Edição diária",
+  "cutoff": "2027-01-01T07:00:00-03:00",
+  "timezone": "America/Sao_Paulo",
+  "sections": [
+    {
+      "name": "Economia",
+      "stories": [
+        {
+          "headline": "Salário mínimo de R$ 1.743 entra em vigor",
+          "summary": "O novo piso nacional passa a valer nesta sexta-feira (1º), com aumento de R$ 122 (7,5%) em relação a 2026. O decreto também fixa R$ 58,10 por dia e R$ 8,30 por hora.",
+          "source": "Planalto / Decreto 13.219, 23/12 (vigência 01/01)",
+          "url": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm"
+        },
+        {
+          "headline": "Simples Nacional mantém tabelas de 2026 até fevereiro",
+          "summary": "A Resolução CGSN 200/2026 adia para 1º de março a cobrança dos novos tributos e outras mudanças do regime. Permanecem válidos em janeiro o fim do regime de caixa e o sublimite de R$ 3,6 milhões para ICMS e ISS; a opção já realizada pelo Simples segue válida.",
+          "source": "Receita Federal, 30/12",
+          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027/"
+        },
+        {
+          "headline": "Desoneração parcial da gasolina é prorrogada até 31 de janeiro",
+          "summary": "O Decreto 13.226 mantém zerada a Cide sobre gasolina e estabelece redução parcial de PIS/Cofins no mês, com alíquotas somadas de cerca de R$ 0,10 por litro. A redução integral de PIS/Cofins sobre o etanol hidratado também foi estendida até 31/01. O efeito nos preços ao consumidor depende do mercado.",
+          "source": "Planalto / Decreto 13.226, 31/12",
+          "url": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13226.htm"
+        },
+        {
+          "headline": "CMN adia exigência ambiental para crédito rural de grandes imóveis",
+          "summary": "A Resolução 5.364 transfere para 6 de abril o início da verificação ambiental na concessão de crédito rural com recursos controlados e direcionados em imóveis acima de 15 módulos fiscais. Os demais prazos seguem inalterados. Um alerta de supressão de vegetação não impede automaticamente o financiamento se a regularidade puder ser demonstrada.",
+          "source": "Ministério da Fazenda, 30/12",
+          "url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-do-cmn/2026/dezembro/cmn-ajusta-cronograma-para-implementacao-de-norma-de-acesso-ao-credito-rural"
+        }
+      ]
+    },
+    {
+      "name": "Previdência",
+      "stories": [
+        {
+          "headline": "INSS amplia prazo de uso da biometria da CNH e título de eleitor",
+          "summary": "Cadastro biométrico nesses documentos poderá ser usado até 30 de junho de 2027 para requerer benefícios. Até essa data também segue dispensada a biometria para pensão por morte, benefícios por incapacidade e salário-maternidade, além de salário-paternidade e afastamento protetivo.",
+          "source": "INSS, 31/12",
+          "url": "https://www.gov.br/inss/pt-br/noticias/prazo-para-usar-cnh-e-titulo-de-eleitor-para-pedir-beneficios-do-inss-e-ampliado-ate-final-de-junho-de-2027"
+        },
+        {
+          "headline": "Requisitos das regras de transição do INSS sobem a partir de hoje",
+          "summary": "Na idade mínima progressiva, passam a valer 60 anos para mulheres e 65 para homens; na regra de pontos, 94 e 104, respectivamente. O mínimo contributivo permanece em 30 e 35 anos. É o cronograma da reforma de 2019; direitos já adquiridos e regras dos pedágios estão preservados.",
+          "source": "Ministério da Previdência, 26/11 (vigência 01/01)",
+          "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/novembro/inss-2027-conheca-as-novas-regras-para-se-aposentar/"
+        },
+        {
+          "headline": "Previc autoriza incorporação de plano da Cyamprev",
+          "summary": "A Portaria Previc 1.041/2026 autoriza a incorporação do Cyamprev II pelo Plano de Aposentadoria Cyamprev e as alterações no regulamento incorporador. A autorização não confirma a data efetiva de migração dos participantes.",
+          "source": "DOU, 28/12",
+          "url": "https://www.in.gov.br/web/dou/-/portaria-previc-n-1.041-de-23-de-dezembro-de-2026-752693231"
+        },
+        {
+          "headline": "Previcampos define alocação para 2027 com foco em títulos públicos",
+          "summary": "A política publicada em 28/12 concentra novas aplicações em títulos federais e fundos exclusivamente lastreados nesses títulos. A tabela registra 17,30% em FIPs na situação de 2026, com alvo zero em 2027; o instituto não tinha Pró-Gestão na elaboração. O documento prevê análise individual de posições preexistentes e não implica venda imediata.",
+          "source": "Diário Oficial de Campos dos Goytacazes, 28/12, p. 3",
+          "url": "https://campos.rj.gov.br/wp-content/uploads/2026/12/DO-ONLINE-2202-28-de-DEZEMBRO-DE-2026-ass-suplemento.pdf#page=3"
+        }
+      ]
+    },
+    {
+      "name": "Esportes",
+      "stories": [
+        {
+          "headline": "Bahia anuncia intenção de disputar concessão da Fonte Nova",
+          "summary": "O CEO Raul Aguirre informou que o clube pretende participar do processo pela concessão do estádio, cujo contrato atual termina em março de 2028. O objetivo é ampliar receitas e melhorar a experiência da torcida; a concessão ainda não foi conquistada.",
+          "source": "ge, 31/12",
+          "url": "https://ge.globo.com/ba/futebol/times/bahia/noticia/2026/12/31/ceo-do-bahia-analisa-temporada-e-anuncia-que-clube-vai-ter-concessao-da-arena-fonte-nova.ghtml"
+        },
+        {
+          "headline": "Liverpool vira contra Aston Villa e estabelece recorde na Premier League",
+          "summary": "Após estar perdendo por 2 a 0, o Liverpool venceu por 5 a 2 fora de casa em 30/12. Segundo o clube, foi a primeira vez na história da liga que uma equipe visitante venceu por três gols de diferença depois de ficar dois gols atrás no placar.",
+          "source": "Liverpool FC, 30/12",
+          "url": "https://www.liverpoolfc.com/news/liverpool-make-premier-league-history-comeback-win-aston-villa"
+        },
+        {
+          "headline": "Sepang nega negociação para sediar abertura da F1 em 2027",
+          "summary": "O diretor do circuito malaio afirmou à agência Bernama que não houve conversas para substituir o Bahrein na primeira corrida ou nos testes de pré-temporada. Até o momento, a previsão é Sakhir receber os testes de 24 a 27 de fevereiro e o GP de 12 a 14 de março.",
+          "source": "Bernama, 29/12",
+          "url": "https://www.bernama.com/en/sports/news.php?id=2652938"
+        },
+        {
+          "headline": "Victoria Mboko prepara retorno ao tênis após lesão no joelho",
+          "summary": "A canadense de 20 anos disse estar pronta para voltar à competição após quase sete meses afastada. Sua estreia na United Cup está prevista para domingo, contra a italiana Elisabetta Cocciaretto.",
+          "source": "TenisBrasil, 28/12",
+          "url": "https://tenisbrasil.uol.com.br/mboko-desembarca-na-australia-e-garante-estar-100-recuperada.html"
+        }
+      ]
+    },
+    {
+      "name": "Inteligência Artificial",
+      "stories": [
+        {
+          "headline": "River AI libera modelo-base de 2,66 trilhões de parâmetros",
+          "summary": "A River AI disponibilizou em 31/12 os pesos do River-1-Base, que aciona 52,8 bilhões de parâmetros por token e aceita até 1 milhão de tokens de contexto. É um modelo pré-treinado, ainda não ajustado para conversar ou seguir instruções. Os resultados de eficiência divulgados são da própria empresa.",
+          "source": "River AI, 31/12",
+          "url": "https://river.ai/river-1-base"
+        },
+        {
+          "headline": "Pesquisa testa quando a IA deve se abster de responder na saúde",
+          "summary": "Pesquisadores da Universidade de Pisa testaram o sistema TRIAGE em cinco bases de classificação clínica. Ele reúne aprendizado de máquina tradicional, explicações geradas por IA e um seletor que se abstém diante de evidências conflitantes ou insuficientes. Modelos tradicionais tiveram melhor resultado para a classe de doença (F1 médio de 0,673 contra 0,476 dos componentes generativos). A pesquisa não comprova eficácia clínica em pacientes.",
+          "source": "arXiv / Artificial Intelligence in Medicine, 30/12",
+          "url": "https://arxiv.org/html/2612.48712v1"
+        },
+        {
+          "headline": "Alibaba amplia ferramentas de voz em tempo real",
+          "summary": "O Model Studio registrou em 30/12 a família Qwen-Audio-4 para conversação, transcrição e síntese de fala. O modelo Live permite interrupções em ambos os sentidos e delegação de tarefas complexas a um modelo de raciocínio enquanto a conversa prossegue; a transcrição inclui opção de distinguir interlocutores. São recursos descritos pelo fornecedor.",
+          "source": "Alibaba Cloud Model Studio, 30/12",
+          "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/newly-released-models"
+        }
+      ]
+    }
+  ]
+}
