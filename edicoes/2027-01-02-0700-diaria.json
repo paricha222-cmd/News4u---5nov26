@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-02-0700-diaria",
+  "title": "Edição diária de 02/01",
+  "cutoff": "2027-01-02T07:00:00-03:00",
+  "timezone": "America/Sao_Paulo",
+  "sections": [
+    {
+      "name": "Economia",
+      "stories": [
+        {
+          "headline": "Pacote fiscal amplia corte de benefícios tributários em 2027",
+          "summary": "A Lei Complementar 239/2026 elevou de 10% para 20% a redução linear dos incentivos fiscais abrangidos, respeitadas as exceções legais. A mudança produz efeitos no Imposto de Renda desde 1º de janeiro; para tributos sujeitos à anterioridade de 90 dias, o marco é 1º de março. A estimativa oficial de impacto da lei é de até R$ 56 bilhões no Orçamento de 2027, não uma economia já realizada.",
+          "source": "Agência Brasil, 01/01",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-veja-mudancas-que-comecam-valer-nesta-sexta-feira"
+        },
+        {
+          "headline": "BYD informa que alcançou 8,4% do mercado brasileiro de veículos",
+          "summary": "Em balanço divulgado em 1º de janeiro, a montadora chinesa informou ter registrado 243.972 emplacamentos no Brasil em 2026, mais que o dobro de 2025. Segundo os dados da própria companhia, a participação subiu de 4,6% para 8,4%, tornando-a a quarta maior fabricante em vendas no país.",
+          "source": "Reuters / InfoMoney, 01/01",
+          "url": "https://www.infomoney.com.br/business/byd-encerra-2026-como-4a-maior-montadora-do-brasil-quase-dobrando-participacao/"
+        },
+        {
+          "headline": "EUA começam a cobrar tarifa de 15% sobre cobre refinado",
+          "summary": "A sobretaxa anunciada pela Casa Branca entrou em vigor em 1º de janeiro, com elevação prevista para 30% em janeiro de 2028. O governo americano busca estimular a capacidade de refino doméstica; analistas alertam para possíveis pressões nos custos de fabricantes que utilizam o metal.",
+          "source": "Agência Brasil / Reuters, 31/12",
+          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-impoe-tarifa-de-15-sobre-importacoes-de-cobre-refinado"
+        },
+        {
+          "headline": "PMI industrial da China sobe, mas permanece abaixo de 50",
+          "summary": "O índice oficial de atividade industrial passou de 49,4 em novembro para 49,5 em dezembro, ainda na faixa de contração. O componente de produção aumentou de 50,5 para 51,2, mas os novos pedidos ficaram em 49,3, sinalizando demanda insuficiente. Os dados foram divulgados pelo instituto nacional de estatística chinês.",
+          "source": "Governo da China / Xinhua, 31/12",
+          "url": "https://english.www.gov.cn/archive/statistics/202612/31/content_WS6b360818c6d00ca5f9a0f2cd.html"
+        }
+      ]
+    },
+    {
+      "name": "Previdência",
+      "stories": [
+        {
+          "headline": "União passa a ter limite anual para compensação previdenciária",
+          "summary": "O art. 6º da Lei Complementar 239/2026 limita a despesa federal de compensação entre RGPS e regimes próprios a R$ 3 bilhões por ano, de 2027 a 2030, com correção vinculada ao crescimento anual do limite de despesas do regime fiscal. A lei preserva benefícios já concedidos e não altera o prazo de análise dos requerimentos.",
+          "source": "Senado Federal / LC 239, 24/11 (aplicação 2027–2030)",
+          "url": "https://legis.senado.gov.br/norma/44462499/publicacao/44462719"
+        },
+        {
+          "headline": "Nova segmentação dos fundos de pensão entra em vigor",
+          "summary": "Desde 1º de janeiro vigora o enquadramento anual da Previc para 239 entidades: 9 no segmento S1, 72 no S2, 89 no S3 e 69 no S4. A Portaria 661/2026 orienta a supervisão proporcional ao porte, à complexidade e aos riscos das EFPC. A classificação não é um ranking de qualidade de gestão.",
+          "source": "Previc, 28/08 (vigência 01/01)",
+          "url": "https://www.gov.br/previc/pt-br/noticias/previc-atualiza-segmentacao-das-entidades-fechadas-de-previdencia-complementar-para-2027"
+        },
+        {
+          "headline": "Salário-paternidade já pode ser solicitado ao INSS",
+          "summary": "Desde 1º de janeiro, o benefício protege a renda de segurados que se afastam do trabalho por nascimento, adoção ou guarda judicial para adoção. A duração geral é de 10 dias em 2027; exige qualidade de segurado e afastamento da atividade remunerada, mas não carência. O pagamento cabe à empresa ou à Previdência, conforme a categoria.",
+          "source": "INSS, 23/12 (vigência 01/01)",
+          "url": "https://www.gov.br/inss/pt-br/noticias/salario-paternidade-pode-ser-pedido-a-partir-de-1o-de-janeiro-de-2027/"
+        },
+        {
+          "headline": "Alagoas autoriza incorporação de mais de R$ 1 bilhão em créditos ao RPPS",
+          "summary": "Segundo o Jornal de Alagoas, a Lei Complementar estadual 76/2026 prevê incorporar direitos creditórios de R$ 944,03 milhões do acordo com a Braskem e R$ 133,35 milhões de ação no STF. São valores nominais, não caixa disponível. A incorporação depende das condições jurídicas de cada crédito e da aprovação do conselho; a ação no STF exige trânsito em julgado. A regulamentação deverá ocorrer em 60 dias.",
+          "source": "Jornal de Alagoas, 31/12",
+          "url": "https://www.jornaldealagoas.com.br/economia/2026/12/31/7985-fundo-previdenciario-de-alagoas-recebera-r-107-bilhao-em-creditos"
+        }
+      ]
+    },
+    {
+      "name": "Esportes",
+      "stories": [
+        {
+          "headline": "São Paulo anuncia Rafael Guanaes como treinador",
+          "summary": "O Tricolor confirmou em 1º de janeiro a contratação do ex-técnico do Mirassol até dezembro de 2028. Guanaes assume na reapresentação do elenco, prevista para este sábado (2).",
+          "source": "São Paulo FC, 01/01",
+          "url": "https://www.saopaulofc.net/rafael-guanaes-e-o-novo-tecnico-do-sao-paulo/"
+        },
+        {
+          "headline": "Juventude contrata Júnior Santos por empréstimo",
+          "summary": "O atacante, artilheiro da Libertadores de 2024 pelo Botafogo, foi anunciado em 31 de dezembro. Vinculado ao Atlético-MG, reforçará o Juventude até o fim de 2027, ano do retorno do clube à Série A.",
+          "source": "EC Juventude, 31/12",
+          "url": "https://www.juventude.com.br/index.php/blog/junior-santos-e-juventude-atacante-chega-ao-jaconi-para-a-temporada-2027"
+        },
+        {
+          "headline": "Fórmula 1 terá corridas mais curtas em 2027",
+          "summary": "O regulamento da temporada, aprovado em 2026, reduz de 305 para 290 km a distância de referência dos GPs e mantém a exceção de Mônaco (260 km). Para provas interrompidas, substitui o limite global de três horas por um horário-limite de encerramento, mantendo duas horas de corrida efetiva.",
+          "source": "Grande Prêmio, 01/01",
+          "url": "https://grandepremio.com/en/f1/what-changes-in-f1-in-2027-shorter-races-10-sprints-more-engine-power-and-the-same-22-drivers/"
+        },
+        {
+          "headline": "Suíça vence Polônia na abertura da United Cup",
+          "summary": "Na reedição da final de 2026, a Suíça derrotou a atual campeã por 2 a 1 em Perth, em 1º de janeiro. Jerome Kym venceu Hubert Hurkacz e a dupla Belinda Bencic e Jakub Paul garantiu o confronto.",
+          "source": "United Cup (ATP/WTA), 01/01",
+          "url": "https://www.unitedcup.com/en/media/news/poland-switzerland-united-cup-2027-friday"
+        }
+      ]
+    },
+    {
+      "name": "Inteligência Artificial",
+      "stories": [
+        {
+          "headline": "Arcee lança dois novos modelos de linguagem com pesos abertos",
+          "summary": "A Arcee AI apresentou em 1º de janeiro o Neo-Flash-Base (426 bilhões de parâmetros) e o Neo-Lite-Base (206 bilhões), ambos com contexto de 512 mil tokens. O Flash reutiliza camadas para ampliar a profundidade efetiva. Os pesos estão disponíveis, mas são modelos-base, ainda sem ajuste para conversação.",
+          "source": "Arcee AI, 01/01",
+          "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base"
+        },
+        {
+          "headline": "IA avaliada para identificar risco de fibrose hepática por ultrassom",
+          "summary": "Em estudo preliminar divulgado em 31 de dezembro, pesquisadores avaliaram o modelo SLUMA-CA com dados de 921 pacientes de 17 fontes clínicas, incluindo dois centros externos reservados para teste. O sistema combina ultrassom e dados clínicos e obteve AUROC de 0,924 na identificação de fibrose significativa na avaliação externa. É um preprint sem revisão por pares, não autorização de uso clínico.",
+          "source": "medRxiv, 31/12",
+          "url": "https://www.medrxiv.org/content/10.64898/2026.12.31.26371212v1"
+        },
+        {
+          "headline": "IA ajuda a projetar ímãs mais eficientes para energia de fusão",
+          "summary": "Pesquisadores do MIT usaram aprendizado por reforço para simular diferentes arranjos de defeitos microscópicos em filmes supercondutores. Em simulações, a densidade crítica de corrente aumentou quase 50% frente ao material sem defeitos. O estudo foi divulgado em 31 de dezembro na revista Newton; a equipe ainda pretende testar os materiais em laboratório.",
+          "source": "MIT News, 31/12",
+          "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231"
+        }
+      ]
+    }
+  ]
+}

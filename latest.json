@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "id": "2027-01-01-1013-correcao",
-  "title": "Edição diária de 01/01 corrigida",
-  "cutoff": "2027-01-01T10:13:00-03:00",
+  "id": "2027-01-02-0700-diaria",
+  "title": "Edição diária de 02/01",
+  "cutoff": "2027-01-02T07:00:00-03:00",
   "timezone": "America/Sao_Paulo",
-  "source_path": "edicoes/2027-01-01-1013-correcao.json",
-  "html_path": "arquivo/news4u-2027-01-01-1013-correcao.html",
-  "markdown_path": "arquivo/news4u-2027-01-01-1013-correcao.md",
-  "content_sha256": "13c0c89bbbeb63a660b5c5c6fbb295b1af06e5b2a3a6500f082d777228c69ba2",
-  "html_sha256": "aa526786ef61be52d7ac3909ccbb1f7b6fe14a36f0a69bac33c78c1263f9b99a",
-  "markdown_sha256": "b43dc0ca5a437972f53be625516c8fc8fcd15c86abbc6c7d5462440b9bc0b13a"
+  "source_path": "edicoes/2027-01-02-0700-diaria.json",
+  "html_path": "arquivo/news4u-2027-01-02-0700-diaria.html",
+  "markdown_path": "arquivo/news4u-2027-01-02-0700-diaria.md",
+  "content_sha256": "88f912fa0ebb0cb861c2e5580feeeaa1c565e37c40bf09ec28b3d7515770f810",
+  "html_sha256": "9d0de1b13eb800525b392da6a78452798a8cc33014a751e40c925f5893b0bf4b",
+  "markdown_sha256": "6dddcb7205a9f248ae960a38b0abce44663a5fa67345c0907bca1159f44f560e"
 }
